@@ -1,0 +1,81 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "53",
+      "url": "/us/md/exec/register/53",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "docs_changes": {
+        "Maryland Register, Volume 53, Issue 23": "Element added"
+      },
+      "colls_changes": {},
+      "title": "Volume 53",
+      "ptag": "collection"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 23",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/23",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 23|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "Maryland Register, Volume 53, Issue 23"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 23",
+      "path": "regulations",
+      "ptag": "container",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/23#regulations",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 23|regulations|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "None"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 23",
+      "path": "regulations|final",
+      "ptag": "container",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/23#regulations/final",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 23|regulations|final|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "None"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 23",
+      "path": "regulations|final|101-01-F",
+      "ptag": "container",
+      "cite": "101-01-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/23#regulations/final/101-01-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 23|regulations|final|101-01-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "101-01-F"
+    }
+  ],
+  "publication_name": "publication/2026-11-24",
+  "codified_date": "2026-12-12",
+  "reasons": {
+    "Maryland Register, Volume 53, Issue 23": [
+      "created"
+    ]
+  }
+}
