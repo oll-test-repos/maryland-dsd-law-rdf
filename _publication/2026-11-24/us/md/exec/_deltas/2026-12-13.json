@@ -1,0 +1,39 @@
+{
+  "data": [
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "04|01|01|.02",
+      "ptag": "section",
+      "cite": "04.01.01.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/04.01.01.02",
+      "doc_mpath": "Code of Maryland Regulations|04|01|01|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Definitions."
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 23",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/exec/register/53/23",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 23|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "Maryland Register, Volume 53, Issue 23"
+    }
+  ],
+  "publication_name": "publication/2026-11-24",
+  "codified_date": "2026-12-13",
+  "reasons": {
+    "Maryland Register, Volume 53, Issue 23": [
+      "effective"
+    ]
+  }
+}
