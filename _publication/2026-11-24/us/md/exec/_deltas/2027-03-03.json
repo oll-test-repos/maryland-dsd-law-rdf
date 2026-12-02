@@ -1,0 +1,81 @@
+{
+  "data": [
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|02|03",
+      "ptag": "container",
+      "cite": "11.02.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.02.03",
+      "doc_mpath": "Code of Maryland Regulations|11|02|03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 03 Leave Benefits"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|02|03|.11",
+      "ptag": "section",
+      "cite": "11.02.03.11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.02.03.11",
+      "doc_mpath": "Code of Maryland Regulations|11|02|03|.11|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".11 Other Forms of Leave with Pay."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|02|03|.19",
+      "ptag": "section",
+      "cite": "11.02.03.19",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.02.03.19",
+      "doc_mpath": "Code of Maryland Regulations|11|02|03|.19|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".19 Organ Donation Leave."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|02|03|.20",
+      "ptag": "section",
+      "cite": "11.02.03.20",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.02.03.20",
+      "doc_mpath": "Code of Maryland Regulations|11|02|03|.20|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".20 Disaster Service Leave."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|02|03|.21",
+      "ptag": "section",
+      "cite": "11.02.03.21",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/11.02.03.21",
+      "doc_mpath": "Code of Maryland Regulations|11|02|03|.21|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".21 Disaster Service Leave."
+    }
+  ],
+  "publication_name": "publication/2026-11-24",
+  "codified_date": "2027-03-03",
+  "reasons": {
+    "Maryland Register, Volume 53, Issue 20": [
+      "expired"
+    ]
+  }
+}
