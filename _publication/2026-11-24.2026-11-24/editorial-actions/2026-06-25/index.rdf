@@ -1,7 +1,0 @@
-<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:oll="https://open.law/us/ngo/oll/_ontology/v0.1/ontology.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
-  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24.2026-11-24/editorial-actions/2026-06-25">
-    <dcterms:isVersionOf rdf:resource="http://regs.maryland.gov/editorial-actions/2026-06-25"/>
-    <rdf:type rdf:resource="https://open.law/us/ngo/oll/_ontology/v0.1/ontology.owl#Document"/>
-    <oll:isPartOfPublication rdf:resource="http://regs.maryland.gov/_publication/2026-11-24.2026-11-24"/>
-  </rdf:Description>
-</rdf:RDF>
