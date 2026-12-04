@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "editorial-actions",
+      "url": "",
+      "lib_mpath": "maryland-dsd/law-rdf|editorial-actions|",
+      "docs_changes": {
+        "Editor Action 2026-09-15": "Element added"
+      },
+      "colls_changes": {},
+      "title": "editorial-actions",
+      "ptag": "collection"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|13|05|.05",
+      "ptag": "section",
+      "cite": "26.13.05.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.13.05.05",
+      "doc_mpath": "Code of Maryland Regulations|26|13|05|.05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".05 Manifest System, Record Keeping, and Reporting."
+    }
+  ],
+  "publication_name": "publication/2026-11-20",
+  "codified_date": "2026-09-15",
+  "reasons": {
+    "Editor Action 2026-09-15": [
+      "created",
+      "effective"
+    ]
+  }
+}
