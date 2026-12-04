@@ -1,0 +1,529 @@
+{
+  "data": [
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|02|01",
+      "ptag": "container",
+      "cite": "08.02.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.02.01",
+      "doc_mpath": "Code of Maryland Regulations|08|02|01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 01 General"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|02|01|.13",
+      "ptag": "section",
+      "cite": "08.02.01.13",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.02.01.13",
+      "doc_mpath": "Code of Maryland Regulations|08|02|01|.13|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".13 Fishery Management Areas."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|02|05",
+      "ptag": "container",
+      "cite": "08.02.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.02.05",
+      "doc_mpath": "Code of Maryland Regulations|08|02|05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 05 Fish"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|02|05|.16",
+      "ptag": "section",
+      "cite": "08.02.05.16",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.02.05.16",
+      "doc_mpath": "Code of Maryland Regulations|08|02|05|.16|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".16 Red Drum."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|03|10",
+      "ptag": "container",
+      "cite": "08.03.10",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.03.10",
+      "doc_mpath": "Code of Maryland Regulations|08|03|10|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 10 General Wildlife Hunting Regulations"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|03|10|.09",
+      "ptag": "section",
+      "cite": "08.03.10.09",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.03.10.09",
+      "doc_mpath": "Code of Maryland Regulations|08|03|10|.09|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".09 Special Permit \u2014 Disabled Persons."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|63|07",
+      "ptag": "container",
+      "cite": "10.63.07",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.63.07",
+      "doc_mpath": "Code of Maryland Regulations|10|63|07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": "Repealed",
+      "title": "Chapter 07 Outpatient Civil Commitment (OCC) Pilot Program [Repealed]"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|63|07|.01",
+      "ptag": "section",
+      "cite": "10.63.07.01",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.63.07.01",
+      "doc_mpath": "Code of Maryland Regulations|10|63|07|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Scope."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|63|07|.02",
+      "ptag": "section",
+      "cite": "10.63.07.02",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.63.07.02",
+      "doc_mpath": "Code of Maryland Regulations|10|63|07|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|63|07|.03",
+      "ptag": "section",
+      "cite": "10.63.07.03",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.63.07.03",
+      "doc_mpath": "Code of Maryland Regulations|10|63|07|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Pilot Program."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|63|07|.04",
+      "ptag": "section",
+      "cite": "10.63.07.04",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.63.07.04",
+      "doc_mpath": "Code of Maryland Regulations|10|63|07|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Length of Time of the Pilot Program."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|63|07|.05",
+      "ptag": "section",
+      "cite": "10.63.07.05",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.63.07.05",
+      "doc_mpath": "Code of Maryland Regulations|10|63|07|.05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".05 Admission Criteria."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|63|07|.06",
+      "ptag": "section",
+      "cite": "10.63.07.06",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.63.07.06",
+      "doc_mpath": "Code of Maryland Regulations|10|63|07|.06|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".06 Application for Admission."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|63|07|.07",
+      "ptag": "section",
+      "cite": "10.63.07.07",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.63.07.07",
+      "doc_mpath": "Code of Maryland Regulations|10|63|07|.07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".07 Application Approval and Development of Treatment Plan."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|63|07|.08",
+      "ptag": "section",
+      "cite": "10.63.07.08",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.63.07.08",
+      "doc_mpath": "Code of Maryland Regulations|10|63|07|.08|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".08 Schedule of Hearing, Notice of Hearing, and Rights."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|63|07|.09",
+      "ptag": "section",
+      "cite": "10.63.07.09",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.63.07.09",
+      "doc_mpath": "Code of Maryland Regulations|10|63|07|.09|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".09 Hearing."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|63|07|.10",
+      "ptag": "section",
+      "cite": "10.63.07.10",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.63.07.10",
+      "doc_mpath": "Code of Maryland Regulations|10|63|07|.10|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".10 Orders."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|63|07|.11",
+      "ptag": "section",
+      "cite": "10.63.07.11",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.63.07.11",
+      "doc_mpath": "Code of Maryland Regulations|10|63|07|.11|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".11 Settlement Conference."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|63|07|.12",
+      "ptag": "section",
+      "cite": "10.63.07.12",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.63.07.12",
+      "doc_mpath": "Code of Maryland Regulations|10|63|07|.12|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".12 Discharge from the Program."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|63|07|.13",
+      "ptag": "section",
+      "cite": "10.63.07.13",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.63.07.13",
+      "doc_mpath": "Code of Maryland Regulations|10|63|07|.13|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".13 Relation to Other Admission Provisions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|63|07|.14",
+      "ptag": "section",
+      "cite": "10.63.07.14",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.63.07.14",
+      "doc_mpath": "Code of Maryland Regulations|10|63|07|.14|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".14 Effective Date."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|03|01",
+      "ptag": "container",
+      "cite": "11.03.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.03.01",
+      "doc_mpath": "Code of Maryland Regulations|11|03|01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 01 Baltimore/Washington International Thurgood Marshall Airport"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|03|01|.01-1",
+      "ptag": "section",
+      "cite": "11.03.01.01-1",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.03.01.01-1",
+      "doc_mpath": "Code of Maryland Regulations|11|03|01|.01-1|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01-1 Incorporation by Reference."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|03|01|.12",
+      "ptag": "section",
+      "cite": "11.03.01.12",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.03.01.12",
+      "doc_mpath": "Code of Maryland Regulations|11|03|01|.12|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".12 Certified Baltimore/Washington International Thurgood Marshall Airport (BWI) Noise Zone."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|03|02",
+      "ptag": "container",
+      "cite": "11.03.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.03.02",
+      "doc_mpath": "Code of Maryland Regulations|11|03|02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 02 Martin State Airport"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|03|02|.03",
+      "ptag": "section",
+      "cite": "11.03.02.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.03.02.03",
+      "doc_mpath": "Code of Maryland Regulations|11|03|02|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Fire Hazards."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|03|02|.03-2",
+      "ptag": "section",
+      "cite": "11.03.02.03-2",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.03.02.03-2",
+      "doc_mpath": "Code of Maryland Regulations|11|03|02|.03-2|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03-2 Fueling and Defueling."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|03|02|.05",
+      "ptag": "section",
+      "cite": "11.03.02.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.03.02.05",
+      "doc_mpath": "Code of Maryland Regulations|11|03|02|.05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".05 Commercial Activity."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|03|02|.10",
+      "ptag": "section",
+      "cite": "11.03.02.10",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.03.02.10",
+      "doc_mpath": "Code of Maryland Regulations|11|03|02|.10|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".10 Certified Martin State Airport (MTN) Noise Zone."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "15|20|07",
+      "ptag": "container",
+      "cite": "15.20.07",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/15.20.07",
+      "doc_mpath": "Code of Maryland Regulations|15|20|07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 07 Agricultural Operation Nutrient Management Plan Requirements"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "15|20|07|.03",
+      "ptag": "section",
+      "cite": "15.20.07.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/15.20.07.03",
+      "doc_mpath": "Code of Maryland Regulations|15|20|07|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "15|20|07|.05",
+      "ptag": "section",
+      "cite": "15.20.07.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/15.20.07.05",
+      "doc_mpath": "Code of Maryland Regulations|15|20|07|.05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".05 Nutrient Management Plan Implementation Requirements."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "17|04|11",
+      "ptag": "container",
+      "cite": "17.04.11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/17.04.11",
+      "doc_mpath": "Code of Maryland Regulations|17|04|11|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 11 Leave"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "17|04|11|.31",
+      "ptag": "section",
+      "cite": "17.04.11.31",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/17.04.11.31",
+      "doc_mpath": "Code of Maryland Regulations|17|04|11|.31|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".31 Paid Family Medical Leave."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|11|07|attachments|09.11.07.01",
+      "ptag": "attachment",
+      "cite": "09.11.07 Attachments - 09.11.07.01",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/initial-attachments/09.11.07.01.pdf",
+      "doc_mpath": "Code of Maryland Regulations|09|11|07|attachments|09110701|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "09.11.07.01"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 15",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/exec/register/53/15",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 15|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "Maryland Register, Volume 53, Issue 15"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|11|07|attachments|09.11.07.01",
+      "ptag": "attachment",
+      "cite": "09.11.07 Attachments - 09.11.07.01",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/15/attachments/09.11.07.01.pdf",
+      "doc_mpath": "Code of Maryland Regulations|09|11|07|attachments|09110701|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "09.11.07.01"
+    }
+  ],
+  "publication_name": "publication/2026-11-24",
+  "codified_date": "2026-08-03",
+  "reasons": {
+    "Maryland Register, Volume 53, Issue 15": [
+      "effective"
+    ]
+  }
+}
