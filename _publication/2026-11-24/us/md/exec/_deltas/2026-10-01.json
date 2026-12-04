@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|34|32|.08",
+      "ptag": "section",
+      "cite": "10.34.32.08",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/10.34.32.08",
+      "doc_mpath": "Code of Maryland Regulations|10|34|32|.08|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".08 Fees."
+    }
+  ],
+  "publication_name": "publication/2026-11-24",
+  "codified_date": "2026-10-01",
+  "reasons": {
+    "Maryland Register, Volume 52, Issue 25": [
+      "expired"
+    ]
+  }
+}
