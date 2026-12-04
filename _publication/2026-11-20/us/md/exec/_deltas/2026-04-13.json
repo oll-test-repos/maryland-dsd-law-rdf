@@ -1,0 +1,1089 @@
+{
+  "data": [
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|18|16",
+      "ptag": "container",
+      "cite": "08.18.16",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.18.16",
+      "doc_mpath": "Code of Maryland Regulations|08|18|16|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 16 Nanticoke River"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|18|16|.02",
+      "ptag": "section",
+      "cite": "08.18.16.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.18.16.02",
+      "doc_mpath": "Code of Maryland Regulations|08|18|16|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Marshyhope Creek."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|18|20",
+      "ptag": "container",
+      "cite": "08.18.20",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.18.20",
+      "doc_mpath": "Code of Maryland Regulations|08|18|20|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 20 Patuxent River"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|18|20|.03",
+      "ptag": "section",
+      "cite": "08.18.20.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.18.20.03",
+      "doc_mpath": "Code of Maryland Regulations|08|18|20|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Patuxent River South Shore."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|15|05",
+      "ptag": "container",
+      "cite": "09.15.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.15.05",
+      "doc_mpath": "Code of Maryland Regulations|09|15|05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 05 Compliance with International Mechanical Code"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|15|05|.01",
+      "ptag": "section",
+      "cite": "09.15.05.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.15.05.01",
+      "doc_mpath": "Code of Maryland Regulations|09|15|05|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Incorporation by Reference."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|15|05|.02",
+      "ptag": "section",
+      "cite": "09.15.05.02",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/09.15.05.02",
+      "doc_mpath": "Code of Maryland Regulations|09|15|05|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Modifications to the International Mechanical Code."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|15|05|.03",
+      "ptag": "section",
+      "cite": "09.15.05.03",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/09.15.05.03",
+      "doc_mpath": "Code of Maryland Regulations|09|15|05|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Provisions Added to the International Mechanical Code."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|05",
+      "ptag": "container",
+      "cite": "09.34.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.05",
+      "doc_mpath": "Code of Maryland Regulations|09|34|05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 05 Crematories \u2014 Definitions"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|05|.02",
+      "ptag": "section",
+      "cite": "09.34.05.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.05.02",
+      "doc_mpath": "Code of Maryland Regulations|09|34|05|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|06",
+      "ptag": "container",
+      "cite": "09.34.06",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.06",
+      "doc_mpath": "Code of Maryland Regulations|09|34|06|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 06 Crematories \u2014 Permit and Registration Process and Fees"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|06|.02",
+      "ptag": "section",
+      "cite": "09.34.06.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.06.02",
+      "doc_mpath": "Code of Maryland Regulations|09|34|06|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Permit Issuing Agency."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|06|.03",
+      "ptag": "section",
+      "cite": "09.34.06.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.06.03",
+      "doc_mpath": "Code of Maryland Regulations|09|34|06|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Permit \u2014 Requirements for Permit for a Crematory Owned by a Corporation, Limited Liability Company, or Partnership."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|06|.04",
+      "ptag": "section",
+      "cite": "09.34.06.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.06.04",
+      "doc_mpath": "Code of Maryland Regulations|09|34|06|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Permit \u2014 Requirements for Permit for a Crematory Owned by a Sole Proprietor."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|06|.05",
+      "ptag": "section",
+      "cite": "09.34.06.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.06.05",
+      "doc_mpath": "Code of Maryland Regulations|09|34|06|.05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".05 Permit \u2014 Requirements for Registration for a Registered Crematory Operator."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|06|.06",
+      "ptag": "section",
+      "cite": "09.34.06.06",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.06.06",
+      "doc_mpath": "Code of Maryland Regulations|09|34|06|.06|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".06 Permit \u2014 Requirements for Permit for a New Crematory Owned by a Corporation, Limited Liability Company, or Partnership."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|06|.07",
+      "ptag": "section",
+      "cite": "09.34.06.07",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.06.07",
+      "doc_mpath": "Code of Maryland Regulations|09|34|06|.07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".07 Permit \u2014 Requirements for a New Crematory Owned by a Sole Proprietor."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|06|.14",
+      "ptag": "section",
+      "cite": "09.34.06.14",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.06.14",
+      "doc_mpath": "Code of Maryland Regulations|09|34|06|.14|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".14 Cremation Prior to Obtaining a Permit."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|07",
+      "ptag": "container",
+      "cite": "09.34.07",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.07",
+      "doc_mpath": "Code of Maryland Regulations|09|34|07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 07 Crematories \u2014 Inspections, Complaints, and Discipline"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|07|.02",
+      "ptag": "section",
+      "cite": "09.34.07.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.07.02",
+      "doc_mpath": "Code of Maryland Regulations|09|34|07|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Inspection by the Office."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|07|.04",
+      "ptag": "section",
+      "cite": "09.34.07.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.07.04",
+      "doc_mpath": "Code of Maryland Regulations|09|34|07|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Complaints."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|08",
+      "ptag": "container",
+      "cite": "09.34.08",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.08",
+      "doc_mpath": "Code of Maryland Regulations|09|34|08|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 08 Crematories \u2014 Crematory Procedures"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|08|.01",
+      "ptag": "section",
+      "cite": "09.34.08.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.08.01",
+      "doc_mpath": "Code of Maryland Regulations|09|34|08|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Scope."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|08|.02",
+      "ptag": "section",
+      "cite": "09.34.08.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.08.02",
+      "doc_mpath": "Code of Maryland Regulations|09|34|08|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Removal, Identification, and Transportation of Human Remains."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|08|.03",
+      "ptag": "section",
+      "cite": "09.34.08.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.08.03",
+      "doc_mpath": "Code of Maryland Regulations|09|34|08|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Crematory Containers."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|08|.05",
+      "ptag": "section",
+      "cite": "09.34.08.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.08.05",
+      "doc_mpath": "Code of Maryland Regulations|09|34|08|.05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".05 Holding Remains."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|08|.06",
+      "ptag": "section",
+      "cite": "09.34.08.06",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.08.06",
+      "doc_mpath": "Code of Maryland Regulations|09|34|08|.06|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".06 Identification of Human Remains Immediately Prior to Cremation or Alkaline Hydrolysis."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|08|.07",
+      "ptag": "section",
+      "cite": "09.34.08.07",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.08.07",
+      "doc_mpath": "Code of Maryland Regulations|09|34|08|.07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".07 Crematory Services Authorization."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|08|.08",
+      "ptag": "section",
+      "cite": "09.34.08.08",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.08.08",
+      "doc_mpath": "Code of Maryland Regulations|09|34|08|.08|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".08 Record of Receipt of Remains."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|08|.09",
+      "ptag": "section",
+      "cite": "09.34.08.09",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.08.09",
+      "doc_mpath": "Code of Maryland Regulations|09|34|08|.09|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".09 Use of a Casket; Embalming."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|08|.10",
+      "ptag": "section",
+      "cite": "09.34.08.10",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.08.10",
+      "doc_mpath": "Code of Maryland Regulations|09|34|08|.10|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".10 Disposition of Processed Human Remains."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|08|.11",
+      "ptag": "section",
+      "cite": "09.34.08.11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.08.11",
+      "doc_mpath": "Code of Maryland Regulations|09|34|08|.11|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".11 Tools."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|08|.12",
+      "ptag": "section",
+      "cite": "09.34.08.12",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.08.12",
+      "doc_mpath": "Code of Maryland Regulations|09|34|08|.12|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".12 Visitors."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|09",
+      "ptag": "container",
+      "cite": "09.34.09",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.09",
+      "doc_mpath": "Code of Maryland Regulations|09|34|09|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 09 Crematories \u2014 Code of Ethics"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|34|09|.02",
+      "ptag": "section",
+      "cite": "09.34.09.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.34.09.02",
+      "doc_mpath": "Code of Maryland Regulations|09|34|09|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 General Professional Practices."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|07|01",
+      "ptag": "container",
+      "cite": "10.07.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.07.01",
+      "doc_mpath": "Code of Maryland Regulations|10|07|01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 01 Acute General Hospitals and Special Hospitals"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|07|01|.02",
+      "ptag": "section",
+      "cite": "10.07.01.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.07.01.02",
+      "doc_mpath": "Code of Maryland Regulations|10|07|01|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Incorporation by Reference."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|07|01|.08",
+      "ptag": "section",
+      "cite": "10.07.01.08",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.07.01.08",
+      "doc_mpath": "Code of Maryland Regulations|10|07|01|.08|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".08 Complaint Investigations."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|07|01|.09",
+      "ptag": "section",
+      "cite": "10.07.01.09",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.07.01.09",
+      "doc_mpath": "Code of Maryland Regulations|10|07|01|.09|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".09 Service Standards \u2014 Nonaccredited Hospitals."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|07|01|.28",
+      "ptag": "section",
+      "cite": "10.07.01.28",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.07.01.28",
+      "doc_mpath": "Code of Maryland Regulations|10|07|01|.28|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".28 Emergency and Disaster Plan."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|07|01|.30",
+      "ptag": "section",
+      "cite": "10.07.01.30",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.07.01.30",
+      "doc_mpath": "Code of Maryland Regulations|10|07|01|.30|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".30 Physical Environment."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|11",
+      "ptag": "container",
+      "cite": "10.09.11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.11",
+      "doc_mpath": "Code of Maryland Regulations|10|09|11|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 11 Maryland Children's Health Program"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|11|.11",
+      "ptag": "section",
+      "cite": "10.09.11.11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.11.11",
+      "doc_mpath": "Code of Maryland Regulations|10|09|11|.11|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".11 Certification Periods."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|24",
+      "ptag": "container",
+      "cite": "10.09.24",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.24",
+      "doc_mpath": "Code of Maryland Regulations|10|09|24|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 24 Medical Assistance Eligibility"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|24|.02",
+      "ptag": "section",
+      "cite": "10.09.24.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.24.02",
+      "doc_mpath": "Code of Maryland Regulations|10|09|24|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|24|.07",
+      "ptag": "section",
+      "cite": "10.09.24.07",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.24.07",
+      "doc_mpath": "Code of Maryland Regulations|10|09|24|.07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".07 Consideration of Income."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|24|.08",
+      "ptag": "section",
+      "cite": "10.09.24.08",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.24.08",
+      "doc_mpath": "Code of Maryland Regulations|10|09|24|.08|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".08 Consideration of Resources for MAGI Exempt Coverage Groups."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|24|.12",
+      "ptag": "section",
+      "cite": "10.09.24.12",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.24.12",
+      "doc_mpath": "Code of Maryland Regulations|10|09|24|.12|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".12 Post-Eligibility Requirements."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|43",
+      "ptag": "container",
+      "cite": "10.09.43",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.43",
+      "doc_mpath": "Code of Maryland Regulations|10|09|43|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 43 Maryland Children's Health Program (MCHP) Premium"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|43|.10",
+      "ptag": "section",
+      "cite": "10.09.43.10",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.43.10",
+      "doc_mpath": "Code of Maryland Regulations|10|09|43|.10|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".10 Certification Periods."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|43|.13",
+      "ptag": "section",
+      "cite": "10.09.43.13",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.43.13",
+      "doc_mpath": "Code of Maryland Regulations|10|09|43|.13|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".13 Program Participation Requirements \u2014 Family Contribution."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|26|02",
+      "ptag": "container",
+      "cite": "10.26.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.26.02",
+      "doc_mpath": "Code of Maryland Regulations|10|26|02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 02 General Regulations"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|26|02|.02",
+      "ptag": "section",
+      "cite": "10.26.02.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.26.02.02",
+      "doc_mpath": "Code of Maryland Regulations|10|26|02|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|26|02|.03",
+      "ptag": "section",
+      "cite": "10.26.02.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.26.02.03",
+      "doc_mpath": "Code of Maryland Regulations|10|26|02|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Application for License."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|26|02|.04",
+      "ptag": "section",
+      "cite": "10.26.02.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.26.02.04",
+      "doc_mpath": "Code of Maryland Regulations|10|26|02|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Approval of Applicant for Licensure."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|26|02|.05",
+      "ptag": "section",
+      "cite": "10.26.02.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.26.02.05",
+      "doc_mpath": "Code of Maryland Regulations|10|26|02|.05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".05 Term, Renewal, Reinstatement, and Inactive Status."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|26|02|.06",
+      "ptag": "section",
+      "cite": "10.26.02.06",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.26.02.06",
+      "doc_mpath": "Code of Maryland Regulations|10|26|02|.06|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".06 Acupuncture on Animals."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|26|02|.07",
+      "ptag": "section",
+      "cite": "10.26.02.07",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.26.02.07",
+      "doc_mpath": "Code of Maryland Regulations|10|26|02|.07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".07 Auricular Detoxification Specialist."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|26|02|.08",
+      "ptag": "section",
+      "cite": "10.26.02.08",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/10.26.02.08",
+      "doc_mpath": "Code of Maryland Regulations|10|26|02|.08|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".08 Acupoint Injection Therapy."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|26|02|.09",
+      "ptag": "section",
+      "cite": "10.26.02.09",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/10.26.02.09",
+      "doc_mpath": "Code of Maryland Regulations|10|26|02|.09|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".09 Name Under Which a Licensee May Practice."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|23",
+      "ptag": "container",
+      "cite": "14.23",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.23",
+      "doc_mpath": "Code of Maryland Regulations|14|23|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Subtitle 23 ALCOHOL, TOBACCO, AND CANNABIS COMMISSION"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|23|01",
+      "ptag": "container",
+      "cite": "14.23.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.23.01",
+      "doc_mpath": "Code of Maryland Regulations|14|23|01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 01 Alcoholic Beverages"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|23|01|.01",
+      "ptag": "section",
+      "cite": "14.23.01.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.23.01.01",
+      "doc_mpath": "Code of Maryland Regulations|14|23|01|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|23|01|.19",
+      "ptag": "section",
+      "cite": "14.23.01.19",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.23.01.19",
+      "doc_mpath": "Code of Maryland Regulations|14|23|01|.19|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".19 Brand Size, Special Pack, Gift Packaging, and Labeling."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|23|02",
+      "ptag": "container",
+      "cite": "14.23.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.23.02",
+      "doc_mpath": "Code of Maryland Regulations|14|23|02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 02 Maryland Cigarette Sales Below Cost Act"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|23|02|.01",
+      "ptag": "section",
+      "cite": "14.23.02.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.23.02.01",
+      "doc_mpath": "Code of Maryland Regulations|14|23|02|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|23|04",
+      "ptag": "container",
+      "cite": "14.23.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.23.04",
+      "doc_mpath": "Code of Maryland Regulations|14|23|04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 04 Alcoholic Beverage Trade Practices"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|23|04|.01",
+      "ptag": "section",
+      "cite": "14.23.04.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.23.04.01",
+      "doc_mpath": "Code of Maryland Regulations|14|23|04|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|23|04|.10",
+      "ptag": "section",
+      "cite": "14.23.04.10",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.23.04.10",
+      "doc_mpath": "Code of Maryland Regulations|14|23|04|.10|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".10 On-Premises Advertising."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|23|04|.12",
+      "ptag": "section",
+      "cite": "14.23.04.12",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.23.04.12",
+      "doc_mpath": "Code of Maryland Regulations|14|23|04|.12|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".12 On-Premises Promotions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "15|06|02",
+      "ptag": "container",
+      "cite": "15.06.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/15.06.02",
+      "doc_mpath": "Code of Maryland Regulations|15|06|02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 02 Plant Pest Control Regulations"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "15|06|02|.06",
+      "ptag": "section",
+      "cite": "15.06.02.06",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/15.06.02.06",
+      "doc_mpath": "Code of Maryland Regulations|15|06|02|.06|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".06 Fee Schedule."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "22|04|02",
+      "ptag": "container",
+      "cite": "22.04.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/22.04.02",
+      "doc_mpath": "Code of Maryland Regulations|22|04|02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 02 Membership in the Employees' System or the Teachers' System \u2014 General"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "22|04|02|.02",
+      "ptag": "section",
+      "cite": "22.04.02.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/22.04.02.02",
+      "doc_mpath": "Code of Maryland Regulations|22|04|02|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Continuation of Membership."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "22|04|02|.03",
+      "ptag": "section",
+      "cite": "22.04.02.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/22.04.02.03",
+      "doc_mpath": "Code of Maryland Regulations|22|04|02|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Membership in the Employees' Pension System."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "22|04|02|.04",
+      "ptag": "section",
+      "cite": "22.04.02.04",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/22.04.02.04",
+      "doc_mpath": "Code of Maryland Regulations|22|04|02|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Membership in the Employees' Pension System."
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 7",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/exec/register/53/7",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 7|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "Maryland Register, Volume 53, Issue 7"
+    }
+  ],
+  "publication_name": "publication/2026-11-20",
+  "codified_date": "2026-04-13",
+  "reasons": {
+    "Maryland Register, Volume 53, Issue 7": [
+      "effective"
+    ]
+  }
+}
