@@ -1,0 +1,96 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "editorial-actions",
+      "url": "",
+      "lib_mpath": "maryland-dsd/law-rdf|editorial-actions|",
+      "docs_changes": {
+        "Editor Action 2026-04-14": "Element added"
+      },
+      "colls_changes": {},
+      "title": "editorial-actions",
+      "ptag": "collection"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|11|01",
+      "ptag": "container",
+      "cite": "10.11.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.11.01",
+      "doc_mpath": "Code of Maryland Regulations|10|11|01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 01 Identification of Infants"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|27|05",
+      "ptag": "container",
+      "cite": "10.27.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.27.05",
+      "doc_mpath": "Code of Maryland Regulations|10|27|05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 05 Practice of Nurse Midwifery"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|27|05|.01",
+      "ptag": "section",
+      "cite": "10.27.05.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.27.05.01",
+      "doc_mpath": "Code of Maryland Regulations|10|27|05|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|27|05|.06",
+      "ptag": "section",
+      "cite": "10.27.05.06",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.27.05.06",
+      "doc_mpath": "Code of Maryland Regulations|10|27|05|.06|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".06 Scope of Practice."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|60|03|.01",
+      "ptag": "section",
+      "cite": "10.60.03.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.60.03.01",
+      "doc_mpath": "Code of Maryland Regulations|10|60|03|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Approval of Training."
+    }
+  ],
+  "publication_name": "publication/2026-11-24",
+  "codified_date": "2026-04-14",
+  "reasons": {
+    "Editor Action 2026-04-14": [
+      "created",
+      "effective"
+    ]
+  }
+}
