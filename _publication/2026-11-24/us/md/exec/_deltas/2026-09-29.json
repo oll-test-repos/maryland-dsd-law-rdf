@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "editorial-actions",
+      "url": "",
+      "lib_mpath": "maryland-dsd/law-rdf|editorial-actions|",
+      "docs_changes": {
+        "Editor Action 2026-09-29": "Element added"
+      },
+      "colls_changes": {},
+      "title": "editorial-actions",
+      "ptag": "collection"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|23|.04",
+      "ptag": "section",
+      "cite": "14.17.23.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.23.04",
+      "doc_mpath": "Code of Maryland Regulations|14|17|23|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Community Reinvestment and Repair Fund Commissions."
+    }
+  ],
+  "publication_name": "publication/2026-11-24",
+  "codified_date": "2026-09-29",
+  "reasons": {
+    "Editor Action 2026-09-29": [
+      "created",
+      "effective"
+    ]
+  }
+}
