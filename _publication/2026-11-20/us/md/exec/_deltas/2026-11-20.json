@@ -1,0 +1,109 @@
+{
+  "data": [
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|12|.01",
+      "ptag": "section",
+      "cite": "26.04.12.01",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/26.04.12.01",
+      "doc_mpath": "Code of Maryland Regulations|26|04|12|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|12|.02",
+      "ptag": "section",
+      "cite": "26.04.12.02",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/26.04.12.02",
+      "doc_mpath": "Code of Maryland Regulations|26|04|12|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Applicability."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|12|.03",
+      "ptag": "section",
+      "cite": "26.04.12.03",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/26.04.12.03",
+      "doc_mpath": "Code of Maryland Regulations|26|04|12|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Licensure."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|12|.04",
+      "ptag": "section",
+      "cite": "26.04.12.04",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/26.04.12.04",
+      "doc_mpath": "Code of Maryland Regulations|26|04|12|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Training Course Requirements."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|12|.05",
+      "ptag": "section",
+      "cite": "26.04.12.05",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/26.04.12.05",
+      "doc_mpath": "Code of Maryland Regulations|26|04|12|.05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".05 Training Course Provider Requirements."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|12|.06",
+      "ptag": "section",
+      "cite": "26.04.12.06",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/26.04.12.06",
+      "doc_mpath": "Code of Maryland Regulations|26|04|12|.06|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".06 Suspension or Revocation of an On-Site Wastewater Property Transfer Inspection License."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|12|.07",
+      "ptag": "section",
+      "cite": "26.04.12.07",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/26.04.12.07",
+      "doc_mpath": "Code of Maryland Regulations|26|04|12|.07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".07 Penalties."
+    }
+  ],
+  "publication_name": "publication/2026-11-20",
+  "codified_date": "2026-11-20",
+  "reasons": {
+    "Editor Action 2026-05-07": [
+      "expired"
+    ]
+  }
+}
