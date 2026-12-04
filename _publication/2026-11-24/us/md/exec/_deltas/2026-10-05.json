@@ -1,0 +1,68 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "editorial-actions",
+      "url": "",
+      "lib_mpath": "maryland-dsd/law-rdf|editorial-actions|",
+      "docs_changes": {
+        "Editor Action 2026-10-05": "Element added"
+      },
+      "colls_changes": {},
+      "title": "editorial-actions",
+      "ptag": "collection"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "13A|01|05|.03",
+      "ptag": "section",
+      "cite": "13A.01.05.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/13A.01.05.03",
+      "doc_mpath": "Code of Maryland Regulations|13A|01|05|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Response to Appeals."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "13A|01|05|.04",
+      "ptag": "section",
+      "cite": "13A.01.05.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/13A.01.05.04",
+      "doc_mpath": "Code of Maryland Regulations|13A|01|05|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 General Procedures."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "13A|01|05|.12",
+      "ptag": "section",
+      "cite": "13A.01.05.12",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/13A.01.05.12",
+      "doc_mpath": "Code of Maryland Regulations|13A|01|05|.12|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".12 Procedures Applicable to Requests to Remove a Local Board Member."
+    }
+  ],
+  "publication_name": "publication/2026-11-24",
+  "codified_date": "2026-10-05",
+  "reasons": {
+    "Editor Action 2026-10-05": [
+      "created",
+      "effective"
+    ]
+  }
+}
