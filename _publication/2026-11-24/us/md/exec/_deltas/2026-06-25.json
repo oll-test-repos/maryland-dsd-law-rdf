@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "editorial-actions",
+      "url": "",
+      "lib_mpath": "maryland-dsd/law-rdf|editorial-actions|",
+      "docs_changes": {
+        "Editor Action 2026-06-25": "Element added"
+      },
+      "colls_changes": {},
+      "title": "editorial-actions",
+      "ptag": "collection"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "01|01|2004|.21",
+      "ptag": "section",
+      "cite": "01.01.2004.21",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/01.01.2004.21",
+      "doc_mpath": "Code of Maryland Regulations|01|01|2004|.21|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Executive Order 01.01.2004.21"
+    }
+  ],
+  "publication_name": "publication/2026-11-24",
+  "codified_date": "2026-06-25",
+  "reasons": {
+    "Editor Action 2026-06-25": [
+      "created",
+      "effective"
+    ]
+  }
+}
