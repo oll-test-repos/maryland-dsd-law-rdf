@@ -1,0 +1,68 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "editorial-actions",
+      "url": "",
+      "lib_mpath": "maryland-dsd/law-rdf|editorial-actions|",
+      "docs_changes": {
+        "Editor Action 2026-08-27": "Element added"
+      },
+      "colls_changes": {},
+      "title": "editorial-actions",
+      "ptag": "collection"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|27|06|.01",
+      "ptag": "section",
+      "cite": "10.27.06.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.27.06.01",
+      "doc_mpath": "Code of Maryland Regulations|10|27|06|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|02|.04",
+      "ptag": "section",
+      "cite": "10.39.02.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.02.04",
+      "doc_mpath": "Code of Maryland Regulations|10|39|02|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Faculty."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|02|.02",
+      "ptag": "section",
+      "cite": "26.04.02.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.04.02.02",
+      "doc_mpath": "Code of Maryland Regulations|26|04|02|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 General Provisions."
+    }
+  ],
+  "publication_name": "publication/2026-11-20",
+  "codified_date": "2026-08-27",
+  "reasons": {
+    "Editor Action 2026-08-27": [
+      "created",
+      "effective"
+    ]
+  }
+}
