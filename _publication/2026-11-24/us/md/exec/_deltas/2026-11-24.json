@@ -1,0 +1,67 @@
+{
+  "data": [
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|34|43",
+      "ptag": "container",
+      "cite": "10.34.43",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.34.43",
+      "doc_mpath": "Code of Maryland Regulations|10|34|43|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 43 Prescription Labeling for Blind, Visually Impaired, and Print Disabled Individuals"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|34|43|.01",
+      "ptag": "section",
+      "cite": "10.34.43.01",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/10.34.43.01",
+      "doc_mpath": "Code of Maryland Regulations|10|34|43|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|34|43|.02",
+      "ptag": "section",
+      "cite": "10.34.43.02",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/10.34.43.02",
+      "doc_mpath": "Code of Maryland Regulations|10|34|43|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 General Requirements."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|34|43|.03",
+      "ptag": "section",
+      "cite": "10.34.43.03",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/10.34.43.03",
+      "doc_mpath": "Code of Maryland Regulations|10|34|43|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Prescription Labeling, Bag Tag, and Medical Guide Alternative\u2014Requirements."
+    }
+  ],
+  "publication_name": "publication/2026-11-24",
+  "codified_date": "2026-11-24",
+  "reasons": {
+    "Maryland Register, Volume 52, Issue 23": [
+      "applicable"
+    ]
+  }
+}
