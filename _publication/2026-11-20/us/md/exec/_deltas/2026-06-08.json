@@ -1,0 +1,683 @@
+{
+  "data": [
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|02|11",
+      "ptag": "container",
+      "cite": "08.02.11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.02.11",
+      "doc_mpath": "Code of Maryland Regulations|08|02|11|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 11 Fishing in Nontidal Waters"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|02|11|.04",
+      "ptag": "section",
+      "cite": "08.02.11.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.02.11.04",
+      "doc_mpath": "Code of Maryland Regulations|08|02|11|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Statewide General Regulations."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|02|21",
+      "ptag": "container",
+      "cite": "08.02.21",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.02.21",
+      "doc_mpath": "Code of Maryland Regulations|08|02|21|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 21 Yellow Perch"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|02|21|.02",
+      "ptag": "section",
+      "cite": "08.02.21.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.02.21.02",
+      "doc_mpath": "Code of Maryland Regulations|08|02|21|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Recreational."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|12|21",
+      "ptag": "container",
+      "cite": "09.12.21",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.12.21",
+      "doc_mpath": "Code of Maryland Regulations|09|12|21|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 21 Employee Injury and Illness Records and Reports"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|12|21|.01",
+      "ptag": "section",
+      "cite": "09.12.21.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.12.21.01",
+      "doc_mpath": "Code of Maryland Regulations|09|12|21|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Purpose."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|12|21|.02",
+      "ptag": "section",
+      "cite": "09.12.21.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.12.21.02",
+      "doc_mpath": "Code of Maryland Regulations|09|12|21|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Incorporation by Reference."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "09|12|21|.04",
+      "ptag": "section",
+      "cite": "09.12.21.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/09.12.21.04",
+      "doc_mpath": "Code of Maryland Regulations|09|12|21|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Variance Procedure for Record Keeping."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|07|04",
+      "ptag": "container",
+      "cite": "10.07.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.07.04",
+      "doc_mpath": "Code of Maryland Regulations|10|07|04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 04 Residential Treatment Centers for Emotionally Disturbed Children and Adolescents"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|07|04|.02",
+      "ptag": "section",
+      "cite": "10.07.04.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.07.04.02",
+      "doc_mpath": "Code of Maryland Regulations|10|07|04|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|07|04|.04",
+      "ptag": "section",
+      "cite": "10.07.04.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.07.04.04",
+      "doc_mpath": "Code of Maryland Regulations|10|07|04|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Licensing Procedure."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|07|04|.11",
+      "ptag": "section",
+      "cite": "10.07.04.11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.07.04.11",
+      "doc_mpath": "Code of Maryland Regulations|10|07|04|.11|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".11 Food Services."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|07|04|.17",
+      "ptag": "section",
+      "cite": "10.07.04.17",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.07.04.17",
+      "doc_mpath": "Code of Maryland Regulations|10|07|04|.17|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".17 Complaint Investigations."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|46",
+      "ptag": "container",
+      "cite": "10.09.46",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.46",
+      "doc_mpath": "Code of Maryland Regulations|10|09|46|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 46 Home and Community-Based Services Waiver for Individuals with Brain Injury"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|46|.02",
+      "ptag": "section",
+      "cite": "10.09.46.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.46.02",
+      "doc_mpath": "Code of Maryland Regulations|10|09|46|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Medical Assistance Eligibility."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|46|.12",
+      "ptag": "section",
+      "cite": "10.09.46.12",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.46.12",
+      "doc_mpath": "Code of Maryland Regulations|10|09|46|.12|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".12 Payment Procedures."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|49",
+      "ptag": "container",
+      "cite": "10.09.49",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.49",
+      "doc_mpath": "Code of Maryland Regulations|10|09|49|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 49 Telehealth Services"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|49|.02",
+      "ptag": "section",
+      "cite": "10.09.49.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.49.02",
+      "doc_mpath": "Code of Maryland Regulations|10|09|49|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|49|.07",
+      "ptag": "section",
+      "cite": "10.09.49.07",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.49.07",
+      "doc_mpath": "Code of Maryland Regulations|10|09|49|.07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".07 Limitations."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|09|49|.08",
+      "ptag": "section",
+      "cite": "10.09.49.08",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.09.49.08",
+      "doc_mpath": "Code of Maryland Regulations|10|09|49|.08|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".08 Reimbursements."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|01",
+      "ptag": "container",
+      "cite": "10.39.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.01",
+      "doc_mpath": "Code of Maryland Regulations|10|39|01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 01 Certified Nursing Assistants"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|01|.01",
+      "ptag": "section",
+      "cite": "10.39.01.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.01.01",
+      "doc_mpath": "Code of Maryland Regulations|10|39|01|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Exceptions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|01|.02",
+      "ptag": "section",
+      "cite": "10.39.01.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.01.02",
+      "doc_mpath": "Code of Maryland Regulations|10|39|01|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|01|.03",
+      "ptag": "section",
+      "cite": "10.39.01.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.01.03",
+      "doc_mpath": "Code of Maryland Regulations|10|39|01|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Fees."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|01|.04",
+      "ptag": "section",
+      "cite": "10.39.01.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.01.04",
+      "doc_mpath": "Code of Maryland Regulations|10|39|01|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 General Provisions for Applications."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|01|.05",
+      "ptag": "section",
+      "cite": "10.39.01.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.01.05",
+      "doc_mpath": "Code of Maryland Regulations|10|39|01|.05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".05 Qualifications for Certification."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|01|.06",
+      "ptag": "section",
+      "cite": "10.39.01.06",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.01.06",
+      "doc_mpath": "Code of Maryland Regulations|10|39|01|.06|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".06 Application for Certification."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|01|.07",
+      "ptag": "section",
+      "cite": "10.39.01.07",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.01.07",
+      "doc_mpath": "Code of Maryland Regulations|10|39|01|.07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".07 Nursing Assistant Competency Evaluation."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|01|.08",
+      "ptag": "section",
+      "cite": "10.39.01.08",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.01.08",
+      "doc_mpath": "Code of Maryland Regulations|10|39|01|.08|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".08 Temporary Practice Certificate."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|01|.09",
+      "ptag": "section",
+      "cite": "10.39.01.09",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.01.09",
+      "doc_mpath": "Code of Maryland Regulations|10|39|01|.09|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".09 Issuance of Certification."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|01|.10",
+      "ptag": "section",
+      "cite": "10.39.01.10",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.01.10",
+      "doc_mpath": "Code of Maryland Regulations|10|39|01|.10|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".10 Expiration and Renewal."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|01|.11",
+      "ptag": "section",
+      "cite": "10.39.01.11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.01.11",
+      "doc_mpath": "Code of Maryland Regulations|10|39|01|.11|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".11 Administrative Reinstatement."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|02",
+      "ptag": "container",
+      "cite": "10.39.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.02",
+      "doc_mpath": "Code of Maryland Regulations|10|39|02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 02 Nursing Assistant Training Programs"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|02|.01",
+      "ptag": "section",
+      "cite": "10.39.02.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.02.01",
+      "doc_mpath": "Code of Maryland Regulations|10|39|02|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|02|.02",
+      "ptag": "section",
+      "cite": "10.39.02.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.02.02",
+      "doc_mpath": "Code of Maryland Regulations|10|39|02|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Initial Approval and Ongoing Responsibilities."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|02|.03",
+      "ptag": "section",
+      "cite": "10.39.02.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.02.03",
+      "doc_mpath": "Code of Maryland Regulations|10|39|02|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Administration."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|02|.04",
+      "ptag": "section",
+      "cite": "10.39.02.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.02.04",
+      "doc_mpath": "Code of Maryland Regulations|10|39|02|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Faculty."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|02|.05",
+      "ptag": "section",
+      "cite": "10.39.02.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.02.05",
+      "doc_mpath": "Code of Maryland Regulations|10|39|02|.05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".05 Facilities and Resources."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|02|.06",
+      "ptag": "section",
+      "cite": "10.39.02.06",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.02.06",
+      "doc_mpath": "Code of Maryland Regulations|10|39|02|.06|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".06 Curriculum."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|02|.07",
+      "ptag": "section",
+      "cite": "10.39.02.07",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.02.07",
+      "doc_mpath": "Code of Maryland Regulations|10|39|02|.07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".07 Evaluation."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|02|.08",
+      "ptag": "section",
+      "cite": "10.39.02.08",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.02.08",
+      "doc_mpath": "Code of Maryland Regulations|10|39|02|.08|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".08 Renewal of Approval."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|02|.09",
+      "ptag": "section",
+      "cite": "10.39.02.09",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.02.09",
+      "doc_mpath": "Code of Maryland Regulations|10|39|02|.09|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".09 Withdrawal of Approval."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|02|.10",
+      "ptag": "section",
+      "cite": "10.39.02.10",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.02.10",
+      "doc_mpath": "Code of Maryland Regulations|10|39|02|.10|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".10 Voluntary Closure."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|02|.11",
+      "ptag": "section",
+      "cite": "10.39.02.11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.02.11",
+      "doc_mpath": "Code of Maryland Regulations|10|39|02|.11|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".11 Hybrid Nursing Assistant Training Programs."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|39|03",
+      "ptag": "container",
+      "cite": "10.39.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.39.03",
+      "doc_mpath": "Code of Maryland Regulations|10|39|03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 03 Certified Medicine Aides"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "30|01|02",
+      "ptag": "container",
+      "cite": "30.01.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/30.01.02",
+      "doc_mpath": "Code of Maryland Regulations|30|01|02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 02 Documents Incorporated by Reference"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "30|01|02|.01",
+      "ptag": "section",
+      "cite": "30.01.02.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/30.01.02.01",
+      "doc_mpath": "Code of Maryland Regulations|30|01|02|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Incorporation by Reference."
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 11",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/exec/register/53/11",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 11|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "Maryland Register, Volume 53, Issue 11"
+    }
+  ],
+  "publication_name": "publication/2026-11-20",
+  "codified_date": "2026-06-08",
+  "reasons": {
+    "Maryland Register, Volume 53, Issue 11": [
+      "effective"
+    ]
+  }
+}
