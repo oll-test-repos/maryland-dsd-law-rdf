@@ -1,0 +1,179 @@
+{
+  "data": [
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|01",
+      "ptag": "container",
+      "cite": "26.04.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.04.01",
+      "doc_mpath": "Code of Maryland Regulations|26|04|01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 01 Quality of Drinking Water in Maryland"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|01|.01",
+      "ptag": "section",
+      "cite": "26.04.01.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.04.01.01",
+      "doc_mpath": "Code of Maryland Regulations|26|04|01|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|01|.01-1",
+      "ptag": "section",
+      "cite": "26.04.01.01-1",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.04.01.01-1",
+      "doc_mpath": "Code of Maryland Regulations|26|04|01|.01-1|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01-1 Incorporation by Reference."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|01|.05-2",
+      "ptag": "section",
+      "cite": "26.04.01.05-2",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.04.01.05-2",
+      "doc_mpath": "Code of Maryland Regulations|26|04|01|.05-2|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".05-2 Treatment Requirements for Surface Water Supplies and Ground Water Supplies Under Direct Influence of Surface Water."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|01|.06",
+      "ptag": "section",
+      "cite": "26.04.01.06",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.04.01.06",
+      "doc_mpath": "Code of Maryland Regulations|26|04|01|.06|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".06 Maximum Contaminant Level for Inorganic Chemicals in Drinking Water."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|01|.07",
+      "ptag": "section",
+      "cite": "26.04.01.07",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.04.01.07",
+      "doc_mpath": "Code of Maryland Regulations|26|04|01|.07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".07 Maximum Contaminant Levels for Organic Chemicals in Drinking Water."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|01|.07-1",
+      "ptag": "section",
+      "cite": "26.04.01.07-1",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.04.01.07-1",
+      "doc_mpath": "Code of Maryland Regulations|26|04|01|.07-1|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".07-1 Best Available Technology for Organic Chemicals."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|01|.11",
+      "ptag": "section",
+      "cite": "26.04.01.11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.04.01.11",
+      "doc_mpath": "Code of Maryland Regulations|26|04|01|.11|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".11 Microbiological Contaminant Sampling and Analytical Requirements for Total Coliform."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|01|.11-4",
+      "ptag": "section",
+      "cite": "26.04.01.11-4",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.04.01.11-4",
+      "doc_mpath": "Code of Maryland Regulations|26|04|01|.11-4|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".11-4 Microbiological Contaminant Monitoring and Reporting Requirements."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|01|.15-2",
+      "ptag": "section",
+      "cite": "26.04.01.15-2",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.04.01.15-2",
+      "doc_mpath": "Code of Maryland Regulations|26|04|01|.15-2|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".15-2 Disinfection Byproducts Sampling and Analytical Requirements."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|01|.20",
+      "ptag": "section",
+      "cite": "26.04.01.20",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.04.01.20",
+      "doc_mpath": "Code of Maryland Regulations|26|04|01|.20|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".20 Public Notification of Variances, Exemptions, and Noncompliance with Standards."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|04|01|.31",
+      "ptag": "section",
+      "cite": "26.04.01.31",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.04.01.31",
+      "doc_mpath": "Code of Maryland Regulations|26|04|01|.31|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".31 Outages, Flooded Wells, and Flooded Springs."
+    }
+  ],
+  "publication_name": "publication/2026-11-20",
+  "codified_date": "2026-07-01",
+  "reasons": {
+    "Maryland Register, Volume 53, Issue 6": [
+      "applicable"
+    ]
+  }
+}
