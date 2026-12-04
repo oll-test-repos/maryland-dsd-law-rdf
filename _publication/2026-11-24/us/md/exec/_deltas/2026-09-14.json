@@ -1,0 +1,1369 @@
+{
+  "data": [
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01",
+      "ptag": "container",
+      "cite": "10.17.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 01 Public Swimming Pools and Spas"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.01",
+      "ptag": "section",
+      "cite": "10.17.01.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.01",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Scope."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.02",
+      "ptag": "section",
+      "cite": "10.17.01.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.02",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.03",
+      "ptag": "section",
+      "cite": "10.17.01.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.03",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Documents Incorporated by Reference."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.04",
+      "ptag": "section",
+      "cite": "10.17.01.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.04",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Application of Requirements."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.05",
+      "ptag": "section",
+      "cite": "10.17.01.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.05",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".05 Construction and Alteration Permits."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.06",
+      "ptag": "section",
+      "cite": "10.17.01.06",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.06",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.06|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".06 Approval After Construction or Alteration."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.06-1",
+      "ptag": "section",
+      "cite": "10.17.01.06-1",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.06-1",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.06-1|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".06-1 Replacements."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.07",
+      "ptag": "section",
+      "cite": "10.17.01.07",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.07",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".07 Replacements."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.08",
+      "ptag": "section",
+      "cite": "10.17.01.08",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.08",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.08|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".08 Operating Permits."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.09",
+      "ptag": "section",
+      "cite": "10.17.01.09",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.09",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.09|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".09 Suspension, Revocation, and Hearings."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.10",
+      "ptag": "section",
+      "cite": "10.17.01.10",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.10",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.10|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".10 Inspections."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.11",
+      "ptag": "section",
+      "cite": "10.17.01.11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.11",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.11|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".11 Compliance Schedules."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.12",
+      "ptag": "section",
+      "cite": "10.17.01.12",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.12",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.12|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".12 Variances."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.13",
+      "ptag": "section",
+      "cite": "10.17.01.13",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.13",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.13|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".13 General Operations, Maintenance, and Required Signage."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.14",
+      "ptag": "section",
+      "cite": "10.17.01.14",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.14",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.14|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".14 Indoor and Outdoor Environment."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.15",
+      "ptag": "section",
+      "cite": "10.17.01.15",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.15",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.15|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".15 Flow Rate, Recirculation, and Suction Entrapment Prevention."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.16",
+      "ptag": "section",
+      "cite": "10.17.01.16",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.16",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.16|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".16 Disinfection, Water Chemistry, and Water Temperature."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.17",
+      "ptag": "section",
+      "cite": "10.17.01.17",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.17",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.17|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".17 Decks and Equipment."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.18",
+      "ptag": "section",
+      "cite": "10.17.01.18",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.18",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.18|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".18 Filter and Equipment Room."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.19",
+      "ptag": "section",
+      "cite": "10.17.01.19",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.19",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.19|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".19 Hygiene Facilities."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.20",
+      "ptag": "section",
+      "cite": "10.17.01.20",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.20",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.20|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".20 Special Requirements for Water Recreational Attractions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.21",
+      "ptag": "section",
+      "cite": "10.17.01.21",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.21",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.21|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".21 Special Requirements for Limited Public-Use Pools."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.22",
+      "ptag": "section",
+      "cite": "10.17.01.22",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.22",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.22|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".22 Policies and Management."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.23",
+      "ptag": "section",
+      "cite": "10.17.01.23",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.23",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.23|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".23 Pool Operator."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.24",
+      "ptag": "section",
+      "cite": "10.17.01.24",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.24",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.24|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".24 Critical and Major Violations."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.25",
+      "ptag": "section",
+      "cite": "10.17.01.25",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.25",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.25|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".25 Pool and Spa Operator\u2019s Course."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.26",
+      "ptag": "section",
+      "cite": "10.17.01.26",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.26",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.26|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".26 Standards for Legacy Recreational and Semipublic Pools."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.27",
+      "ptag": "section",
+      "cite": "10.17.01.27",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.27",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.27|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".27 Standards for Legacy Public Spas."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.28",
+      "ptag": "section",
+      "cite": "10.17.01.28",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.28",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.28|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".28 Standards for Legacy Limited Public-Use Pools."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.28-1",
+      "ptag": "section",
+      "cite": "10.17.01.28-1",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.28-1",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.28-1|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".28-1 Drain System Figures."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.29",
+      "ptag": "section",
+      "cite": "10.17.01.29",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.29",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.29|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".29 Standards for Legacy Water Recreational Attractions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.30",
+      "ptag": "section",
+      "cite": "10.17.01.30",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.30",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.30|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".30 Standards for Legacy Public Wading Pools."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.31",
+      "ptag": "section",
+      "cite": "10.17.01.31",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.31",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.31|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".31 Standards for Legacy Public Therapy Pools."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.32",
+      "ptag": "section",
+      "cite": "10.17.01.32",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.32",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.32|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".32 Legacy User Load."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.33",
+      "ptag": "section",
+      "cite": "10.17.01.33",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.33",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.33|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".33 Legacy Public Pool or Spa Site."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.34",
+      "ptag": "section",
+      "cite": "10.17.01.34",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.34",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.34|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".34 Legacy Barriers."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.35",
+      "ptag": "section",
+      "cite": "10.17.01.35",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.35",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.35|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".35 Legacy Decks."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.36",
+      "ptag": "section",
+      "cite": "10.17.01.36",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.36",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.36|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".36 Legacy Equipment Rooms."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.37",
+      "ptag": "section",
+      "cite": "10.17.01.37",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.37",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.37|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".37 Legacy Pipe Material."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.38",
+      "ptag": "section",
+      "cite": "10.17.01.38",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.38",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.38|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".38 Legacy Circulation Systems."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.39",
+      "ptag": "section",
+      "cite": "10.17.01.39",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.39",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.39|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".39 Legacy Circulation System Components."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.40",
+      "ptag": "section",
+      "cite": "10.17.01.40",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.40",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.40|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".40 Legacy Diving Area and Equipment."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.41",
+      "ptag": "section",
+      "cite": "10.17.01.41",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.41",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.41|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".41 Legacy Suction Entrapment Prevention."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.42",
+      "ptag": "section",
+      "cite": "10.17.01.42",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.42",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.42|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".42 Legacy Chemical Storage Area."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.43",
+      "ptag": "section",
+      "cite": "10.17.01.43",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.43",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.43|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".43 Legacy Hydrostatic Relief Valves."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.44",
+      "ptag": "section",
+      "cite": "10.17.01.44",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.44",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.44|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".44 Legacy Ventilation of Indoor Facilities."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.45",
+      "ptag": "section",
+      "cite": "10.17.01.45",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.45",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.45|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".45 Legacy Plumbing."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.46",
+      "ptag": "section",
+      "cite": "10.17.01.46",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.46",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.46|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".46 Legacy Toilet, Hand Sink, and Shower Facilities."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.47",
+      "ptag": "section",
+      "cite": "10.17.01.47",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.47",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.47|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".47 Accommodations for Disabled Individuals."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.48",
+      "ptag": "section",
+      "cite": "10.17.01.48",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.48",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.48|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".48 Sanitary Quality of Water."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.49",
+      "ptag": "section",
+      "cite": "10.17.01.49",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.49",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.49|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".49 Chemical Handling and Storage."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.50",
+      "ptag": "section",
+      "cite": "10.17.01.50",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.50",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.50|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".50 Control of Infectious and Contagious Diseases."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.51",
+      "ptag": "section",
+      "cite": "10.17.01.51",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.51",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.51|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".51 Injury and Illness Reports."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.52",
+      "ptag": "section",
+      "cite": "10.17.01.52",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.52",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.52|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".52 Disinfection of Swimsuits and Towels."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.53",
+      "ptag": "section",
+      "cite": "10.17.01.53",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.53",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.53|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".53 Variances."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.54",
+      "ptag": "section",
+      "cite": "10.17.01.54",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.54",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.54|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".54 Compliance Schedules."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "10|17|01|.55",
+      "ptag": "section",
+      "cite": "10.17.01.55",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/10.17.01.55",
+      "doc_mpath": "Code of Maryland Regulations|10|17|01|.55|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".55 Standardization and Audits of Local Health Departments."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|17|06",
+      "ptag": "container",
+      "cite": "11.17.06",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.17.06",
+      "doc_mpath": "Code of Maryland Regulations|11|17|06|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 06 Identification Cards"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|17|06|.02",
+      "ptag": "section",
+      "cite": "11.17.06.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.17.06.02",
+      "doc_mpath": "Code of Maryland Regulations|11|17|06|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Minor Application."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|17|06|.03",
+      "ptag": "section",
+      "cite": "11.17.06.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.17.06.03",
+      "doc_mpath": "Code of Maryland Regulations|11|17|06|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Duplicate."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|17|06|.04",
+      "ptag": "section",
+      "cite": "11.17.06.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.17.06.04",
+      "doc_mpath": "Code of Maryland Regulations|11|17|06|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Correction."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|17|06|.05",
+      "ptag": "section",
+      "cite": "11.17.06.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.17.06.05",
+      "doc_mpath": "Code of Maryland Regulations|11|17|06|.05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".05 Fees Not Refundable."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|17|06|.06",
+      "ptag": "section",
+      "cite": "11.17.06.06",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/11.17.06.06",
+      "doc_mpath": "Code of Maryland Regulations|11|17|06|.06|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".06 Waiver of Fee."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|17|06|.07",
+      "ptag": "section",
+      "cite": "11.17.06.07",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/11.17.06.07",
+      "doc_mpath": "Code of Maryland Regulations|11|17|06|.07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".07 Duplicate."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|17|06|.08",
+      "ptag": "section",
+      "cite": "11.17.06.08",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/11.17.06.08",
+      "doc_mpath": "Code of Maryland Regulations|11|17|06|.08|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".08 Correction."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|17|06|.09",
+      "ptag": "section",
+      "cite": "11.17.06.09",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/11.17.06.09",
+      "doc_mpath": "Code of Maryland Regulations|11|17|06|.09|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".09 Fees Not Refundable."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "11|17|06|.10",
+      "ptag": "section",
+      "cite": "11.17.06.10",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/exec/comar/11.17.06.10",
+      "doc_mpath": "Code of Maryland Regulations|11|17|06|.10|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".10 Waiver of Fee."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "13A|12|06",
+      "ptag": "container",
+      "cite": "13A.12.06",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/13A.12.06",
+      "doc_mpath": "Code of Maryland Regulations|13A|12|06|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 06 Disciplinary Actions and Denials"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "13A|12|06|.02",
+      "ptag": "section",
+      "cite": "13A.12.06.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/13A.12.06.02",
+      "doc_mpath": "Code of Maryland Regulations|13A|12|06|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Grounds for Disciplinary Action or Denial."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "13A|12|06|.03",
+      "ptag": "section",
+      "cite": "13A.12.06.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/13A.12.06.03",
+      "doc_mpath": "Code of Maryland Regulations|13A|12|06|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Petition for Disciplinary Action or Denial."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|01",
+      "ptag": "container",
+      "cite": "14.17.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.01",
+      "doc_mpath": "Code of Maryland Regulations|14|17|01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 01 Definitions"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|01|.01",
+      "ptag": "section",
+      "cite": "14.17.01.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.01.01",
+      "doc_mpath": "Code of Maryland Regulations|14|17|01|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|05",
+      "ptag": "container",
+      "cite": "14.17.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.05",
+      "doc_mpath": "Code of Maryland Regulations|14|17|05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 05 Application Process and Issuance of Licenses"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|05|.05",
+      "ptag": "section",
+      "cite": "14.17.05.05",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.05.05",
+      "doc_mpath": "Code of Maryland Regulations|14|17|05|.05|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".05 Issuance of a License or Rescission of a Conditional License."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|10",
+      "ptag": "container",
+      "cite": "14.17.10",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.10",
+      "doc_mpath": "Code of Maryland Regulations|14|17|10|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 10 Cannabis Grower Operations"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|10|.03",
+      "ptag": "section",
+      "cite": "14.17.10.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.10.03",
+      "doc_mpath": "Code of Maryland Regulations|14|17|10|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Cannabis Grower Controls."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|10|.09",
+      "ptag": "section",
+      "cite": "14.17.10.09",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.10.09",
+      "doc_mpath": "Code of Maryland Regulations|14|17|10|.09|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".09 Standard Operating Procedures."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|10|.10",
+      "ptag": "section",
+      "cite": "14.17.10.10",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/14.17.10.10",
+      "doc_mpath": "Code of Maryland Regulations|14|17|10|.10|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".10 Minimum Labor Standards."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|12",
+      "ptag": "container",
+      "cite": "14.17.12",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.12",
+      "doc_mpath": "Code of Maryland Regulations|14|17|12|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 12 Cannabis Dispensary Operations"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|12|.03",
+      "ptag": "section",
+      "cite": "14.17.12.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.12.03",
+      "doc_mpath": "Code of Maryland Regulations|14|17|12|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Micro Dispensary."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|12|.04",
+      "ptag": "section",
+      "cite": "14.17.12.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.12.04",
+      "doc_mpath": "Code of Maryland Regulations|14|17|12|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Dispensary Operations."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|13",
+      "ptag": "container",
+      "cite": "14.17.13",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.13",
+      "doc_mpath": "Code of Maryland Regulations|14|17|13|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 13 Cannabis Products"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|13|.12",
+      "ptag": "section",
+      "cite": "14.17.13.12",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.13.12",
+      "doc_mpath": "Code of Maryland Regulations|14|17|13|.12|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".12 Novel Product Requests."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|13|.13",
+      "ptag": "section",
+      "cite": "14.17.13.13",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/14.17.13.13",
+      "doc_mpath": "Code of Maryland Regulations|14|17|13|.13|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".13 Sublingual Pouches."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|18",
+      "ptag": "container",
+      "cite": "14.17.18",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.18",
+      "doc_mpath": "Code of Maryland Regulations|14|17|18|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 18 Finished Product Packaging"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|18|.02",
+      "ptag": "section",
+      "cite": "14.17.18.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.18.02",
+      "doc_mpath": "Code of Maryland Regulations|14|17|18|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 General Packaging Requirements."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|18|.07",
+      "ptag": "section",
+      "cite": "14.17.18.07",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.18.07",
+      "doc_mpath": "Code of Maryland Regulations|14|17|18|.07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".07 Prohibited Packaging and Labeling."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|18|.08",
+      "ptag": "section",
+      "cite": "14.17.18.08",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/comar/14.17.18.08",
+      "doc_mpath": "Code of Maryland Regulations|14|17|18|.08|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".08 Sublingual Pouch Packaging and Labeling."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|22",
+      "ptag": "container",
+      "cite": "14.17.22",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.22",
+      "doc_mpath": "Code of Maryland Regulations|14|17|22|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 22 Hearing Procedures"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|22|.02",
+      "ptag": "section",
+      "cite": "14.17.22.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.22.02",
+      "doc_mpath": "Code of Maryland Regulations|14|17|22|.02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".02 Definitions."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|17|22|.09",
+      "ptag": "section",
+      "cite": "14.17.22.09",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.17.22.09",
+      "doc_mpath": "Code of Maryland Regulations|14|17|22|.09|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".09 Hearings."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|22|01",
+      "ptag": "container",
+      "cite": "14.22.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.22.01",
+      "doc_mpath": "Code of Maryland Regulations|14|22|01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 01 General Regulations"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|22|01|.07",
+      "ptag": "section",
+      "cite": "14.22.01.07",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.22.01.07",
+      "doc_mpath": "Code of Maryland Regulations|14|22|01|.07|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".07 Case Information."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|22|01|.09",
+      "ptag": "section",
+      "cite": "14.22.01.09",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.22.01.09",
+      "doc_mpath": "Code of Maryland Regulations|14|22|01|.09|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".09 Offense Score."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "14|22|01|.10",
+      "ptag": "section",
+      "cite": "14.22.01.10",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/14.22.01.10",
+      "doc_mpath": "Code of Maryland Regulations|14|22|01|.10|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".10 Computation of the Offender Score."
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 18",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/exec/register/53/18",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 18|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "Maryland Register, Volume 53, Issue 18"
+    }
+  ],
+  "publication_name": "publication/2026-11-24",
+  "codified_date": "2026-09-14",
+  "reasons": {
+    "Maryland Register, Volume 53, Issue 18": [
+      "effective"
+    ]
+  }
+}
