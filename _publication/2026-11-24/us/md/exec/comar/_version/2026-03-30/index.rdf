@@ -1,0 +1,1875 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:oll="https://open.law/us/ngo/oll/_ontology/v0.1/ontology.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar">
+    <dcterms:available rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-24</dcterms:available>
+    <dcterms:creator xml:lang="en">Open Law Library</dcterms:creator>
+    <dcterms:isVersionOf rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/us/md/exec/comar"/>
+    <dcterms:rights xml:lang="en">Public Domain</dcterms:rights>
+    <dcterms:tableOfContents>
+Title 01 EXECUTIVE DEPARTMENT
+Title 02 OFFICE OF THE ATTORNEY GENERAL
+Title 03 COMPTROLLER OF THE TREASURY
+Title 04 DEPARTMENT OF GENERAL SERVICES
+Title 05 DEPARTMENT OF HOUSING AND COMMUNITY DEVELOPMENT
+Title 07 DEPARTMENT OF HUMAN SERVICES
+Title 08 DEPARTMENT OF NATURAL RESOURCES
+Title 09 MARYLAND DEPARTMENT OF LABOR
+Title 10 MARYLAND DEPARTMENT OF HEALTH
+Title 11 DEPARTMENT OF TRANSPORTATION
+Title 12 DEPARTMENT OF PUBLIC SAFETY AND CORRECTIONAL SERVICES
+Title 13A STATE BOARD OF EDUCATION
+Title 13B MARYLAND HIGHER EDUCATION COMMISSION
+Title 14 INDEPENDENT AGENCIES
+Title 15 MARYLAND DEPARTMENT OF AGRICULTURE
+Title 16 DEPARTMENT OF JUVENILE SERVICES
+Title 17 DEPARTMENT OF BUDGET AND MANAGEMENT
+Title 18 DEPARTMENT OF ASSESSMENTS AND TAXATION
+Title 19A STATE ETHICS COMMISSION
+Title 20 PUBLIC SERVICE COMMISSION
+Title 21 STATE PROCUREMENT REGULATIONS
+Title 22 STATE RETIREMENT AND PENSION SYSTEM
+Title 23 BOARD OF PUBLIC WORKS
+Title 24 DEPARTMENT OF COMMERCE
+Title 25 OFFICE OF THE STATE TREASURER
+Title 26 DEPARTMENT OF THE ENVIRONMENT
+Title 27 CRITICAL AREA COMMISSION FOR THE CHESAPEAKE AND ATLANTIC COASTAL BAYS
+Title 28 OFFICE OF ADMINISTRATIVE HEARINGS
+Title 29 DEPARTMENT OF STATE POLICE
+Title 30 MARYLAND INSTITUTE FOR EMERGENCY MEDICAL SERVICES SYSTEMS (MIEMSS)
+Title 31 MARYLAND INSURANCE ADMINISTRATION
+Title 32 MARYLAND DEPARTMENT OF AGING
+Title 33 STATE BOARD OF ELECTIONS
+Title 34 DEPARTMENT OF PLANNING
+Title 35 MARYLAND DEPARTMENT OF VETERANS AND MILITARY FAMILIES
+Title 36 MARYLAND STATE LOTTERY AND GAMING CONTROL AGENCY
+</dcterms:tableOfContents>
+    <dcterms:title xml:lang="en">Code of Maryland Regulations</dcterms:title>
+    <rdf:type rdf:resource="https://open.law/us/ngo/oll/_ontology/v0.1/ontology.owl#DocumentVersion"/>
+    <rdfs:label xml:lang="en">[2026-11-24/2026-03-30]: Code of Maryland Regulations</rdfs:label>
+    <oll:codifiedDate>2026-03-30</oll:codifiedDate>
+    <oll:docId>Code of Maryland Regulations</oll:docId>
+    <oll:hasChanges rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/_changes"/>
+    <oll:isPartOfPublication rdf:resource="http://regs.maryland.gov/_publication/2026-11-24"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/08.02.03">
+    <dcterms:title xml:lang="en">Chapter 03 Blue Crabs</dcterms:title>
+    <oll:cite xml:lang="en">08.02.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|08|02|03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/08.02.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/08.02.03.14">
+    <dcterms:title xml:lang="en">.14 General.</dcterms:title>
+    <oll:cite xml:lang="en">08.02.03.14</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|08|02|03|.14|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/08.02.03.14</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/08.02.08">
+    <dcterms:title xml:lang="en">Chapter 08 Shellfish — General</dcterms:title>
+    <oll:cite xml:lang="en">08.02.08</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|08|02|08|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/08.02.08</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/08.02.08.01">
+    <dcterms:title xml:lang="en">.01 Importation of Shellfish.</dcterms:title>
+    <oll:cite xml:lang="en">08.02.08.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|08|02|08|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/08.02.08.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.03.16">
+    <dcterms:title xml:lang="en">Chapter 16 Virtual Currency Kiosks</dcterms:title>
+    <oll:cite xml:lang="en">09.03.16</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|03|16|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.03.16</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.03.16.01">
+    <dcterms:title xml:lang="en">.01 Scope.</dcterms:title>
+    <oll:cite xml:lang="en">09.03.16.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|03|16|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.03.16.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.03.16.02">
+    <dcterms:title xml:lang="en">.02 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">09.03.16.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|03|16|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.03.16.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.56">
+    <dcterms:title xml:lang="en">Chapter 56 Maryland Swimming Pool and Spa Standards</dcterms:title>
+    <oll:cite xml:lang="en">09.12.56</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|56|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.56</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.56.03">
+    <dcterms:title xml:lang="en">.03 Incorporation by Reference.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.56.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|56|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.56.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.56.05">
+    <dcterms:title xml:lang="en">.05 Amendments.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.56.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|56|.05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.56.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66">
+    <dcterms:title xml:lang="en">Chapter 66 Inflatable Amusement Attractions</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.02">
+    <dcterms:title xml:lang="en">.02 Incorporation by Reference.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.03">
+    <dcterms:title xml:lang="en">.03 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.09">
+    <dcterms:title xml:lang="en">.09 Applicability of ASTM F2374-22.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.09</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.09|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.09</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.10">
+    <dcterms:title xml:lang="en">.10 Operation.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.10</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.10|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.10</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.11">
+    <dcterms:title xml:lang="en">.11 Injury Reporting and Recording.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.12">
+    <dcterms:title xml:lang="en">.12 Records and Reports.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.12</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.12|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.12</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.13">
+    <dcterms:title xml:lang="en">.13 Design Criteria.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.13</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.13|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.13</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.14">
+    <dcterms:title xml:lang="en">.14 Access, Egress, and Walking Surfaces.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.14</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.14|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.14</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.15">
+    <dcterms:title xml:lang="en">.15 Signage.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.15</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.15|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.15</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.16">
+    <dcterms:title xml:lang="en">.16 General Environment.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.16</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.16|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.16</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.17">
+    <dcterms:title xml:lang="en">.17 Fire Protection.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.17</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.17|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.17</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.18">
+    <dcterms:title xml:lang="en">.18 Equipment and Materials.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.18</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.18|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.18</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.19">
+    <dcterms:title xml:lang="en">.19 Location and Operation.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.19</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.19|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.19</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.20">
+    <dcterms:title xml:lang="en">.20 Electrical Requirements.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.20</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.20|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.20</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.21">
+    <dcterms:title xml:lang="en">.21 Rules of Procedure for Hearings.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.21</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.21|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.21</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.22">
+    <dcterms:title xml:lang="en">.22 Variances.</dcterms:title>
+    <oll:cite xml:lang="en">09.12.66.22</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|12|66|.22|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.12.66.22</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.10">
+    <dcterms:title xml:lang="en">Chapter 10 Natural Organic Reduction — Definitions</dcterms:title>
+    <oll:cite xml:lang="en">09.34.10</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|10|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.10</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.10.01">
+    <dcterms:title xml:lang="en">.01 Scope.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.10.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|10|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.10.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.10.02">
+    <dcterms:title xml:lang="en">.02 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.10.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|10|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.10.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11">
+    <dcterms:title xml:lang="en">Chapter 11 Natural Organic Reduction—Permits, Registration Process, and Fees</dcterms:title>
+    <oll:cite xml:lang="en">09.34.11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.01">
+    <dcterms:title xml:lang="en">.01 Scope.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.11.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|11|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.11.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.02">
+    <dcterms:title xml:lang="en">.02 Permit Issuing Agency.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.11.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|11|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.11.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.03">
+    <dcterms:title xml:lang="en">.03 Permit Requirements for a Reduction Facility Owned by a Corporation, Limited Liability Company, or Partnership.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.11.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|11|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.11.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.04">
+    <dcterms:title xml:lang="en">.04 Permit Requirements for a Reduction Facility Owned by a Sole Proprietor.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.11.04</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|11|.04|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.11.04</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.05">
+    <dcterms:title xml:lang="en">.05 Permit Requirements for Registration for a Registered Reduction Operator.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.11.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|11|.05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.11.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.06">
+    <dcterms:title xml:lang="en">.06 Permit Requirements for a New Reduction Facility.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.11.06</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|11|.06|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.11.06</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.07">
+    <dcterms:title xml:lang="en">.07 Surety Bond Requirements.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.11.07</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|11|.07|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.11.07</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.08">
+    <dcterms:title xml:lang="en">.08 Change of Information.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.11.08</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|11|.08|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.11.08</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.09">
+    <dcterms:title xml:lang="en">.09 Renewal.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.11.09</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|11|.09|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.11.09</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.10">
+    <dcterms:title xml:lang="en">.10 Lapsed Permit.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.11.10</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|11|.10|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.11.10</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.11">
+    <dcterms:title xml:lang="en">.11 Hearings—Permit Denial.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.11.11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|11|.11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.11.11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.12">
+    <dcterms:title xml:lang="en">.12 Fees.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.11.12</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|11|.12|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.11.12</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.13">
+    <dcterms:title xml:lang="en">.13 Display of Permit.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.11.13</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|11|.13|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.11.13</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.14">
+    <dcterms:title xml:lang="en">.14 Reduction Prior to Obtaining a Permit.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.11.14</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|11|.14|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.11.14</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.12">
+    <dcterms:title xml:lang="en">Chapter 12 Natural Organic Reduction—Inspections, Complaints, and Discipline</dcterms:title>
+    <oll:cite xml:lang="en">09.34.12</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|12|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.12</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.12.01">
+    <dcterms:title xml:lang="en">.01 Scope.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.12.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|12|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.12.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.12.02">
+    <dcterms:title xml:lang="en">.02 Inspection by the Office.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.12.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|12|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.12.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.12.03">
+    <dcterms:title xml:lang="en">.03 Reports, Deficiencies, Violations, and Penalties.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.12.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|12|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.12.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.12.04">
+    <dcterms:title xml:lang="en">.04 Complaints.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.12.04</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|12|.04|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.12.04</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.12.05">
+    <dcterms:title xml:lang="en">.05 Investigations.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.12.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|12|.05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.12.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.12.06">
+    <dcterms:title xml:lang="en">.06 Grounds for Discipline.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.12.06</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|12|.06|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.12.06</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13">
+    <dcterms:title xml:lang="en">Chapter 13 Natural Organic Reduction—Inspections, Complaints, and Discipline</dcterms:title>
+    <oll:cite xml:lang="en">09.34.13</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|13|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.13</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.01">
+    <dcterms:title xml:lang="en">.01 Scope.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.13.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|13|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.13.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.02">
+    <dcterms:title xml:lang="en">.02 Removal, Identification, and Transportation of Human Remains.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.13.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|13|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.13.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.03">
+    <dcterms:title xml:lang="en">.03 Vessels.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.13.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|13|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.13.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.04">
+    <dcterms:title xml:lang="en">.04 Holding Facilities.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.13.04</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|13|.04|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.13.04</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.05">
+    <dcterms:title xml:lang="en">.05 Holding Remains.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.13.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|13|.05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.13.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.06">
+    <dcterms:title xml:lang="en">.06 Identification of Human Remains Immediately Prior to Natural Organic Reduction.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.13.06</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|13|.06|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.13.06</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.07">
+    <dcterms:title xml:lang="en">.07 Natural Organic Reduction Authorization.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.13.07</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|13|.07|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.13.07</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.08">
+    <dcterms:title xml:lang="en">.08 Record of Receipt of Remains.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.13.08</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|13|.08|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.13.08</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.09">
+    <dcterms:title xml:lang="en">.09 Reduction Procedures and Prohibited Acts.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.13.09</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|13|.09|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.13.09</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.10">
+    <dcterms:title xml:lang="en">.10 Disposition of Soil Remains.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.13.10</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|13|.10|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.13.10</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.11">
+    <dcterms:title xml:lang="en">.11 Testing of Soil Remains.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.13.11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|13|.11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.13.11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.12">
+    <dcterms:title xml:lang="en">.12 Tools.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.13.12</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|13|.12|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.13.12</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.13">
+    <dcterms:title xml:lang="en">.13 Visitors.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.13.13</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|13|.13|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.13.13</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.14">
+    <dcterms:title xml:lang="en">Chapter 14 Natural Organic Reduction—Code of Ethics</dcterms:title>
+    <oll:cite xml:lang="en">09.34.14</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|14|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.14</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.14.01">
+    <dcterms:title xml:lang="en">.01 Scope.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.14.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|14|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.14.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.14.02">
+    <dcterms:title xml:lang="en">.02 General Professional Practice.</dcterms:title>
+    <oll:cite xml:lang="en">09.34.14.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|34|14|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.34.14.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.37.03">
+    <dcterms:title xml:lang="en">Chapter 03 Grant Programs for the Public Safety Apprenticeship Program and the Apprenticeship Career Training Pilot Program for Formerly Incarcerated Individuals</dcterms:title>
+    <oll:cite xml:lang="en">09.37.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|37|03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.37.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.37.03.01">
+    <dcterms:title xml:lang="en">.01 Purpose.</dcterms:title>
+    <oll:cite xml:lang="en">09.37.03.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|37|03|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.37.03.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.37.03.02">
+    <dcterms:title xml:lang="en">.02 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">09.37.03.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|37|03|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.37.03.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.37.03.05">
+    <dcterms:title xml:lang="en">.05 Retention of Grant Records.</dcterms:title>
+    <oll:cite xml:lang="en">09.37.03.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|37|03|.05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.37.03.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.37.03.08">
+    <dcterms:title xml:lang="en">.08 Amount of Public Safety Apprenticeship Program Grant.</dcterms:title>
+    <oll:cite xml:lang="en">09.37.03.08</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|37|03|.08|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.37.03.08</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42">
+    <dcterms:title xml:lang="en">Subtitle 42 FAMILY AND MEDICAL LEAVE INSURANCE PROGRAM</dcterms:title>
+    <oll:cite xml:lang="en">09.42</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.01">
+    <dcterms:title xml:lang="en">Chapter 01 General Provisions</dcterms:title>
+    <oll:cite xml:lang="en">09.42.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.01.01">
+    <dcterms:title xml:lang="en">.01 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.01.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|01|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.01.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.01.02">
+    <dcterms:title xml:lang="en">.02 General Regulations.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.01.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|01|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.01.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.01.03">
+    <dcterms:title xml:lang="en">.03 Required Templates and Forms.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.01.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|01|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.01.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02">
+    <dcterms:title xml:lang="en">Chapter 02 Contributions</dcterms:title>
+    <oll:cite xml:lang="en">09.42.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.01">
+    <dcterms:title xml:lang="en">.01 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.02.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|02|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.02.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.02">
+    <dcterms:title xml:lang="en">.02 Employer Registration Requirements.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.02.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|02|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.02.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.03">
+    <dcterms:title xml:lang="en">.03 Registration of New Employers After Contributions Begin.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.02.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|02|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.02.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.04">
+    <dcterms:title xml:lang="en">.04 Qualified Employment.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.02.04</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|02|.04|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.02.04</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.05">
+    <dcterms:title xml:lang="en">.05 Employer Contributions.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.02.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|02|.05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.02.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.06">
+    <dcterms:title xml:lang="en">.06 Employer Size.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.02.06</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|02|.06|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.02.06</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.07">
+    <dcterms:title xml:lang="en">.07 Failure to Deduct from Payroll.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.02.07</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|02|.07|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.02.07</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.08">
+    <dcterms:title xml:lang="en">.08 Wage Reporting and Payment Schedule.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.02.08</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|02|.08|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.02.08</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.09">
+    <dcterms:title xml:lang="en">.09 Contribution and Wage Report Delinquencies.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.02.09</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|02|.09|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.02.09</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.10">
+    <dcterms:title xml:lang="en">.10 Contribution Overpayments.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.02.10</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|02|.10|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.02.10</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03">
+    <dcterms:title xml:lang="en">Chapter 03 Equivalent Private Insurance Plans</dcterms:title>
+    <oll:cite xml:lang="en">09.42.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.01">
+    <dcterms:title xml:lang="en">.01 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.03.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|03|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.03.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.02">
+    <dcterms:title xml:lang="en">.02 General.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.03.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|03|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.03.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.03">
+    <dcterms:title xml:lang="en">.03 EPIP Requirements.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.03.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|03|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.03.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.04">
+    <dcterms:title xml:lang="en">.04 Job Protection and Retaliation.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.03.04</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|03|.04|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.03.04</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.05">
+    <dcterms:title xml:lang="en">.05 Employer Application Process.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.03.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|03|.05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.03.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.06">
+    <dcterms:title xml:lang="en">.06 Oversight of EPIPs by the Division.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.03.06</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|03|.06|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.03.06</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.07">
+    <dcterms:title xml:lang="en">.07 Record Keeping Requirements.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.03.07</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|03|.07|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.03.07</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.08">
+    <dcterms:title xml:lang="en">.08 Additional Reporting Requirements for Employers who Have Selected an EPIP.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.03.08</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|03|.08|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.03.08</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.09">
+    <dcterms:title xml:lang="en">.09 EPIP Termination Rules.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.03.09</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|03|.09|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.03.09</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.10">
+    <dcterms:title xml:lang="en">.10 Temporary Provisions.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.03.10</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|03|.10|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.03.10</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04">
+    <dcterms:title xml:lang="en">Chapter 04 Claims</dcterms:title>
+    <oll:cite xml:lang="en">09.42.04</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|04|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.04</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.01">
+    <dcterms:title xml:lang="en">.01 General.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.04.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|04|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.04.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.02">
+    <dcterms:title xml:lang="en">.02 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.04.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|04|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.04.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.03">
+    <dcterms:title xml:lang="en">.03 Qualifying Events.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.04.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|04|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.04.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.04">
+    <dcterms:title xml:lang="en">.04 Application Process.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.04.04</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|04|.04|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.04.04</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.05">
+    <dcterms:title xml:lang="en">.05 Determination of Length of FAMLI Leave.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.04.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|04|.05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.04.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.06">
+    <dcterms:title xml:lang="en">.06 FAMLI Benefit Calculation.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.04.06</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|04|.06|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.04.06</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.07">
+    <dcterms:title xml:lang="en">.07 Intermittent FAMLI Leave Benefit Request Process.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.04.07</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|04|.07|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.04.07</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.08">
+    <dcterms:title xml:lang="en">.08 Notice Requirements.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.04.08</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|04|.08|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.04.08</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.09">
+    <dcterms:title xml:lang="en">.09 Coordination of Benefits.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.04.09</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|04|.09|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.04.09</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.10">
+    <dcterms:title xml:lang="en">.10 Benefit Payment Process.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.04.10</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|04|.10|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.04.10</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.11">
+    <dcterms:title xml:lang="en">.11 Finding of Fraud After Benefit Approval.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.04.11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|04|.11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.04.11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.12">
+    <dcterms:title xml:lang="en">.12 Special EPIP Provisions.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.04.12</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|04|.12|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.04.12</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.05">
+    <dcterms:title xml:lang="en">Chapter 05 Dispute Resolution</dcterms:title>
+    <oll:cite xml:lang="en">09.42.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.05.01">
+    <dcterms:title xml:lang="en">.01 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.05.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|05|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.05.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.05.02">
+    <dcterms:title xml:lang="en">.02 EPIP Denial or Termination Review.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.05.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|05|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.05.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.05.03">
+    <dcterms:title xml:lang="en">.03 Claimant and Benefit Disqualification Reconsideration and Appeals.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.05.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|05|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.05.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.05.04">
+    <dcterms:title xml:lang="en">.04 Contribution Liability Reconsideration and Appeals.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.05.04</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|05|.04|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.05.04</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.05.05">
+    <dcterms:title xml:lang="en">.05 Special EPIP Provisions.</dcterms:title>
+    <oll:cite xml:lang="en">09.42.05.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|09|42|05|.05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/09.42.05.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.01.15">
+    <dcterms:title xml:lang="en">Chapter 15 Exemption from Self-Referral Laws</dcterms:title>
+    <oll:cite xml:lang="en">10.01.15</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|01|15|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.01.15</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.01.15.02">
+    <dcterms:title xml:lang="en">.02 Definitions—Applicable to Health Occupations Article, §1-301 et seq., Annotated Code of Maryland.</dcterms:title>
+    <oll:cite xml:lang="en">10.01.15.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|01|15|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.01.15.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.01.15.03">
+    <dcterms:title xml:lang="en">.03 Definitions—For Exemption from Self-Referral Laws.</dcterms:title>
+    <oll:cite xml:lang="en">10.01.15.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|01|15|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.01.15.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.01.15.05">
+    <dcterms:title xml:lang="en">.05 Request for Exemption.</dcterms:title>
+    <oll:cite xml:lang="en">10.01.15.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|01|15|.05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.01.15.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.01.15.06">
+    <dcterms:title xml:lang="en">.06 Timetable for the Secretary's Action.</dcterms:title>
+    <oll:cite xml:lang="en">10.01.15.06</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|01|15|.06|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.01.15.06</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.01.15.07">
+    <dcterms:title xml:lang="en">.07 Renewal of Exemption.</dcterms:title>
+    <oll:cite xml:lang="en">10.01.15.07</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|01|15|.07|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.01.15.07</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.07.01">
+    <dcterms:title xml:lang="en">Chapter 01 Acute General Hospitals and Special Hospitals</dcterms:title>
+    <oll:cite xml:lang="en">10.07.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|07|01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.07.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.07.01.23">
+    <dcterms:title xml:lang="en">.23 Guidelines Governing the Transfer of Patients Between Hospitals.</dcterms:title>
+    <oll:cite xml:lang="en">10.07.01.23</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|07|01|.23|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.07.01.23</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.07.01.24">
+    <dcterms:title xml:lang="en">.24 Physician Credentialing Process.</dcterms:title>
+    <oll:cite xml:lang="en">10.07.01.24</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|07|01|.24|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.07.01.24</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.09.57">
+    <dcterms:title xml:lang="en">Chapter 57 Partially Capitated Programs Authority</dcterms:title>
+    <oll:cite xml:lang="en">10.09.57</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|09|57|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.09.57</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.09.57.10">
+    <dcterms:title xml:lang="en">.10 Financial Solvency.</dcterms:title>
+    <oll:cite xml:lang="en">10.09.57.10</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|09|57|.10|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.09.57.10</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.09.79">
+    <dcterms:title xml:lang="en">Chapter 79 Presumptive Eligibility for Correctional Facilities</dcterms:title>
+    <oll:cite xml:lang="en">10.09.79</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|09|79|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.09.79</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.09.79.02">
+    <dcterms:title xml:lang="en">.02 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">10.09.79.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|09|79|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.09.79.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.11.01">
+    <dcterms:title xml:lang="en">Chapter 01 Identification of Infants</dcterms:title>
+    <oll:cite xml:lang="en">10.11.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|11|01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.11.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.11.01.02">
+    <dcterms:title xml:lang="en">.02 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">10.11.01.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|11|01|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.11.01.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.11.02">
+    <dcterms:title xml:lang="en">Chapter 02 Early Hearing Detection and Intervention Program</dcterms:title>
+    <oll:cite xml:lang="en">10.11.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|11|02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.11.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.11.02.03">
+    <dcterms:title xml:lang="en">.03 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">10.11.02.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|11|02|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.11.02.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.12.03">
+    <dcterms:title xml:lang="en">Chapter 03 Cosmetic Surgical Facilities</dcterms:title>
+    <oll:cite xml:lang="en">10.12.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|12|03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.12.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.22.12">
+    <dcterms:title xml:lang="en">Chapter 12 Eligibility for and Access to Community Services for Individuals with Developmental Disability</dcterms:title>
+    <oll:cite xml:lang="en">10.22.12</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|22|12|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.22.12</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.22.12.03">
+    <dcterms:title xml:lang="en">.03 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">10.22.12.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|22|12|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.22.12.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.22.12.05">
+    <dcterms:title xml:lang="en">.05 Eligibility Criteria and Preliminary Determination Process.</dcterms:title>
+    <oll:cite xml:lang="en">10.22.12.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|22|12|.05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.22.12.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.22.12.07">
+    <dcterms:title xml:lang="en">.07 Eligibility Determination Process — Determination of Service Priority Category and Description of Categories.</dcterms:title>
+    <oll:cite xml:lang="en">10.22.12.07</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|22|12|.07|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.22.12.07</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/11.12.07">
+    <dcterms:title xml:lang="en">Chapter 07 Assessment of Fines</dcterms:title>
+    <oll:cite xml:lang="en">11.12.07</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|11|12|07|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/11.12.07</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/11.12.07.01">
+    <dcterms:title xml:lang="en">.01 Standards.</dcterms:title>
+    <oll:cite xml:lang="en">11.12.07.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|11|12|07|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/11.12.07.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/12.11.10">
+    <dcterms:title xml:lang="en">Chapter 10 Private Home Detention Monitoring Agencies</dcterms:title>
+    <oll:cite xml:lang="en">12.11.10</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|12|11|10|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/12.11.10</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/12.11.10.06">
+    <dcterms:title xml:lang="en">.06 Continuing Obligations of Licensee.</dcterms:title>
+    <oll:cite xml:lang="en">12.11.10.06</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|12|11|10|.06|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/12.11.10.06</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/12.11.10.09">
+    <dcterms:title xml:lang="en">.09 Standards of Operation.</dcterms:title>
+    <oll:cite xml:lang="en">12.11.10.09</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|12|11|10|.09|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/12.11.10.09</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08">
+    <dcterms:title xml:lang="en">Chapter 08 Students at Risk for Reading Difficulties</dcterms:title>
+    <oll:cite xml:lang="en">13A.03.08</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|13A|03|08|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/13A.03.08</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.01">
+    <dcterms:title xml:lang="en">.01 Scope.</dcterms:title>
+    <oll:cite xml:lang="en">13A.03.08.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|13A|03|08|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/13A.03.08.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.02">
+    <dcterms:title xml:lang="en">.02 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">13A.03.08.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|13A|03|08|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/13A.03.08.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.03">
+    <dcterms:title xml:lang="en">.03 Student Screening.</dcterms:title>
+    <oll:cite xml:lang="en">13A.03.08.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|13A|03|08|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/13A.03.08.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.04">
+    <dcterms:title xml:lang="en">.04 Screening Instrument and Delivery.</dcterms:title>
+    <oll:cite xml:lang="en">13A.03.08.04</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|13A|03|08|.04|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/13A.03.08.04</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.05">
+    <dcterms:title xml:lang="en">.05 Screening Data and Supplemental Reading Instruction.</dcterms:title>
+    <oll:cite xml:lang="en">13A.03.08.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|13A|03|08|.05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/13A.03.08.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.06">
+    <dcterms:title xml:lang="en">.06 Progress Monitoring.</dcterms:title>
+    <oll:cite xml:lang="en">13A.03.08.06</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|13A|03|08|.06|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/13A.03.08.06</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.07">
+    <dcterms:title xml:lang="en">.07 Reporting Requirements.</dcterms:title>
+    <oll:cite xml:lang="en">13A.03.08.07</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|13A|03|08|.07|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/13A.03.08.07</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.08">
+    <dcterms:title xml:lang="en">.08 Evaluation of Reading Screeners and Reading Interventions.</dcterms:title>
+    <oll:cite xml:lang="en">13A.03.08.08</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|13A|03|08|.08|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element removed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/13A.03.08.08</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.04.18">
+    <dcterms:title xml:lang="en">Chapter 18 Program in Comprehensive Health Education</dcterms:title>
+    <oll:cite xml:lang="en">13A.04.18</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|13A|04|18|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/13A.04.18</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.04.18.01">
+    <dcterms:title xml:lang="en">.01 Comprehensive Health Education Instructional Programs for Grades Prekindergarten—12.</dcterms:title>
+    <oll:cite xml:lang="en">13A.04.18.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|13A|04|18|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/13A.04.18.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/14.01.05">
+    <dcterms:title xml:lang="en">Chapter 05 Policy Review, Final Action, Upper Payment Limits</dcterms:title>
+    <oll:cite xml:lang="en">14.01.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|14|01|05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/14.01.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14">
+    <dcterms:title xml:lang="en">Chapter 14 Energy Storage</dcterms:title>
+    <oll:cite xml:lang="en">20.50.14</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|20|50|14|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/20.50.14</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.01">
+    <dcterms:title xml:lang="en">.01 Applicability.</dcterms:title>
+    <oll:cite xml:lang="en">20.50.14.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|20|50|14|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/20.50.14.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.02">
+    <dcterms:title xml:lang="en">.02 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">20.50.14.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|20|50|14|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/20.50.14.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.03">
+    <dcterms:title xml:lang="en">.03 Incorporation by Reference.</dcterms:title>
+    <oll:cite xml:lang="en">20.50.14.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|20|50|14|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/20.50.14.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.04">
+    <dcterms:title xml:lang="en">.04 Maryland Energy Storage Program Administration.</dcterms:title>
+    <oll:cite xml:lang="en">20.50.14.04</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|20|50|14|.04|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/20.50.14.04</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.05">
+    <dcterms:title xml:lang="en">.05 Electric Company Owned Front-Of-The Meter Energy Storage Device Enrollment and Registration in the Maryland Energy Storage Program.</dcterms:title>
+    <oll:cite xml:lang="en">20.50.14.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|20|50|14|.05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/20.50.14.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.06">
+    <dcterms:title xml:lang="en">.06 Behind-The-Meter Energy Storage Device Enrollment and Registration in the Maryland Energy Storage Program.</dcterms:title>
+    <oll:cite xml:lang="en">20.50.14.06</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|20|50|14|.06|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/20.50.14.06</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.07">
+    <dcterms:title xml:lang="en">.07 Non-Electric Company Owned Front-Of-The-Meter Energy Storage Device Enrollment and Registration in the Maryland Energy Storage Program.</dcterms:title>
+    <oll:cite xml:lang="en">20.50.14.07</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|20|50|14|.07|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/20.50.14.07</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.08">
+    <dcterms:title xml:lang="en">.08 Exemptions and Waivers from Regulations for Front-Of-The-Meter Energy Storage Devices.</dcterms:title>
+    <oll:cite xml:lang="en">20.50.14.08</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|20|50|14|.08|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/20.50.14.08</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.09">
+    <dcterms:title xml:lang="en">.09 Stakeholder Engagement and Participation Requirements for Front-Of-The-Meter Energy Storage Devices.</dcterms:title>
+    <oll:cite xml:lang="en">20.50.14.09</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|20|50|14|.09|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/20.50.14.09</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.10">
+    <dcterms:title xml:lang="en">.10 Safety, Siting, and Environmental Requirements for Front-Of-The-Meter Energy Storage Devices.</dcterms:title>
+    <oll:cite xml:lang="en">20.50.14.10</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|20|50|14|.10|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/20.50.14.10</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.11">
+    <dcterms:title xml:lang="en">.11 Department of Natural Resources Power Plant Research Program Review on Behalf of the State Agencies for Front-Of-The-Meter Energy Storage Devices.</dcterms:title>
+    <oll:cite xml:lang="en">20.50.14.11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|20|50|14|.11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/20.50.14.11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.12">
+    <dcterms:title xml:lang="en">.12 Commission Approvals for Front-Of-The-Meter Energy Storage Devices.</dcterms:title>
+    <oll:cite xml:lang="en">20.50.14.12</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|20|50|14|.12|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/20.50.14.12</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.13">
+    <dcterms:title xml:lang="en">.13 Annual Reporting.</dcterms:title>
+    <oll:cite xml:lang="en">20.50.14.13</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|20|50|14|.13|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/20.50.14.13</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.01">
+    <dcterms:title xml:lang="en">Chapter 01 General Administrative Provisions</dcterms:title>
+    <oll:cite xml:lang="en">26.09.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.01.02">
+    <dcterms:title xml:lang="en">.02 Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.01.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|01|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.01.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.01.03">
+    <dcterms:title xml:lang="en">.03 Incorporation by Reference.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.01.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|01|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.01.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.01.04">
+    <dcterms:title xml:lang="en">.04 Selection and Responsibilities of CO2 Budget Source Compliance Account Authorized Account Representatives.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.01.04</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|01|.04|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.01.04</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.02">
+    <dcterms:title xml:lang="en">Chapter 02 Applicability, Determining Compliance, and Allowance Distribution</dcterms:title>
+    <oll:cite xml:lang="en">26.09.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.02.03">
+    <dcterms:title xml:lang="en">.03 Distribution of CO2 Allowances and Compliance.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.02.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|02|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.02.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.02.06">
+    <dcterms:title xml:lang="en">.06 Limited Industrial Exemption.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.02.06</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|02|.06|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.02.06</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.02.07">
+    <dcterms:title xml:lang="en">.07 Long Term Contract Set-aside Account.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.02.07</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|02|.07|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.02.07</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.02.10">
+    <dcterms:title xml:lang="en">.10 Monitoring Requirements.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.02.10</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|02|.10|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.02.10</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.02.11">
+    <dcterms:title xml:lang="en">.11 Record Keeping and Reporting.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.02.11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|02|.11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.02.11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03">
+    <dcterms:title xml:lang="en">Chapter 03 Offset Projects [Repealed]</dcterms:title>
+    <oll:cite xml:lang="en">26.09.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:reason xml:lang="en">Repealed</oll:reason>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.01">
+    <dcterms:title xml:lang="en">.01 Purpose.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.03.01</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|03|.01|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element removed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.03.01</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.02">
+    <dcterms:title xml:lang="en">.02 General Requirements for CO2 Emission Offset Projects.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.03.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|03|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element removed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.03.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.03">
+    <dcterms:title xml:lang="en">.03 Landfill Methane Capture and Destruction Project Standards.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.03.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|03|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element removed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.03.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.04">
+    <dcterms:title xml:lang="en">.04 Sequestration of Carbon due to Reforestation, Improved Forest Management, or Avoided Conversion.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.03.04</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|03|.04|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element removed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.03.04</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.05">
+    <dcterms:title xml:lang="en">.05 Avoided Methane Emissions from Agricultural Manure Management Operations.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.03.05</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|03|.05|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element removed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.03.05</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.06">
+    <dcterms:title xml:lang="en">.06 Accreditation of Independent Verifiers.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.03.06</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|03|.06|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element removed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.03.06</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.07">
+    <dcterms:title xml:lang="en">.07 Awarding and Recording of CO2 Offset Allowances.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.03.07</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|03|.07|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element removed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.03.07</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.08">
+    <dcterms:title xml:lang="en">.08 Accreditation of Independent Verifiers.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.03.08</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|03|.08|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element removed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.03.08</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.09">
+    <dcterms:title xml:lang="en">.09 Awarding and Recording of CO2 Offset Allowances.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.03.09</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|03|.09|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element removed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.03.09</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.04">
+    <dcterms:title xml:lang="en">Chapter 04 Auctions</dcterms:title>
+    <oll:cite xml:lang="en">26.09.04</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|04|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.04</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.04.03">
+    <dcterms:title xml:lang="en">.03 Consumer Energy Efficiency Account.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.04.03</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|04|.03|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.04.03</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.04.06">
+    <dcterms:title xml:lang="en">.06 Auction of CO2 Allowances.</dcterms:title>
+    <oll:cite xml:lang="en">26.09.04.06</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|09|04|.06|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.09.04.06</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.11.02">
+    <dcterms:title xml:lang="en">Chapter 02 Permits, Approvals, and Registration</dcterms:title>
+    <oll:cite xml:lang="en">26.11.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|11|02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.11.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.11.02.19">
+    <dcterms:title xml:lang="en">.19 Fee Schedule: Title V Permit or a State Permit to Operate.</dcterms:title>
+    <oll:cite xml:lang="en">26.11.02.19</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|11|02|.19|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.11.02.19</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.11.20">
+    <dcterms:title xml:lang="en">Chapter 20 Mobile Sources</dcterms:title>
+    <oll:cite xml:lang="en">26.11.20</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|11|20|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.11.20</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.11.20.02">
+    <dcterms:title xml:lang="en">.02 Motor Vehicle Emission Control Devices.</dcterms:title>
+    <oll:cite xml:lang="en">26.11.20.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|11|20|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.11.20.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.28.02">
+    <dcterms:title xml:lang="en">Chapter 02 Benchmarking and Reporting</dcterms:title>
+    <oll:cite xml:lang="en">26.28.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|28|02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.28.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.28.02.02">
+    <dcterms:title xml:lang="en">.02 Reporting Requirements of Building Owners.</dcterms:title>
+    <oll:cite xml:lang="en">26.28.02.02</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|26|28|02|.02|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/exec/comar/26.28.02.02</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/_changes">
+    <rdf:_100 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.09"/>
+    <rdf:_101 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.10"/>
+    <rdf:_102 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04"/>
+    <rdf:_103 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.01"/>
+    <rdf:_104 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.02"/>
+    <rdf:_105 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.03"/>
+    <rdf:_106 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.04"/>
+    <rdf:_107 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.05"/>
+    <rdf:_108 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.06"/>
+    <rdf:_109 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.07"/>
+    <rdf:_10 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.56.05"/>
+    <rdf:_110 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.08"/>
+    <rdf:_111 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.09"/>
+    <rdf:_112 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.10"/>
+    <rdf:_113 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.11"/>
+    <rdf:_114 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.04.12"/>
+    <rdf:_115 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.05"/>
+    <rdf:_116 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.05.01"/>
+    <rdf:_117 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.05.02"/>
+    <rdf:_118 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.05.03"/>
+    <rdf:_119 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.05.04"/>
+    <rdf:_11 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66"/>
+    <rdf:_120 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.05.05"/>
+    <rdf:_121 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.01.15"/>
+    <rdf:_122 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.01.15.02"/>
+    <rdf:_123 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.01.15.03"/>
+    <rdf:_124 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.01.15.05"/>
+    <rdf:_125 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.01.15.06"/>
+    <rdf:_126 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.01.15.07"/>
+    <rdf:_127 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.07.01"/>
+    <rdf:_128 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.07.01.23"/>
+    <rdf:_129 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.07.01.24"/>
+    <rdf:_12 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.02"/>
+    <rdf:_130 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.09.57"/>
+    <rdf:_131 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.09.57.10"/>
+    <rdf:_132 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.09.79"/>
+    <rdf:_133 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.09.79.02"/>
+    <rdf:_134 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.11.01"/>
+    <rdf:_135 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.11.01.02"/>
+    <rdf:_136 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.11.02"/>
+    <rdf:_137 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.11.02.03"/>
+    <rdf:_138 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.12.03"/>
+    <rdf:_139 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.22.12"/>
+    <rdf:_13 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.03"/>
+    <rdf:_140 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.22.12.03"/>
+    <rdf:_141 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.22.12.05"/>
+    <rdf:_142 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/10.22.12.07"/>
+    <rdf:_143 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/11.12.07"/>
+    <rdf:_144 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/11.12.07.01"/>
+    <rdf:_145 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/12.11.10"/>
+    <rdf:_146 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/12.11.10.06"/>
+    <rdf:_147 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/12.11.10.09"/>
+    <rdf:_148 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08"/>
+    <rdf:_149 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.01"/>
+    <rdf:_14 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.09"/>
+    <rdf:_150 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.02"/>
+    <rdf:_151 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.03"/>
+    <rdf:_152 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.04"/>
+    <rdf:_153 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.05"/>
+    <rdf:_154 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.06"/>
+    <rdf:_155 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.07"/>
+    <rdf:_156 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.03.08.08"/>
+    <rdf:_157 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.04.18"/>
+    <rdf:_158 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/13A.04.18.01"/>
+    <rdf:_159 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/14.01.05"/>
+    <rdf:_15 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.10"/>
+    <rdf:_160 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14"/>
+    <rdf:_161 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.01"/>
+    <rdf:_162 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.02"/>
+    <rdf:_163 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.03"/>
+    <rdf:_164 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.04"/>
+    <rdf:_165 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.05"/>
+    <rdf:_166 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.06"/>
+    <rdf:_167 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.07"/>
+    <rdf:_168 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.08"/>
+    <rdf:_169 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.09"/>
+    <rdf:_16 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.11"/>
+    <rdf:_170 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.10"/>
+    <rdf:_171 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.11"/>
+    <rdf:_172 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.12"/>
+    <rdf:_173 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/20.50.14.13"/>
+    <rdf:_174 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.01"/>
+    <rdf:_175 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.01.02"/>
+    <rdf:_176 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.01.03"/>
+    <rdf:_177 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.01.04"/>
+    <rdf:_178 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.02"/>
+    <rdf:_179 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.02.03"/>
+    <rdf:_17 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.12"/>
+    <rdf:_180 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.02.06"/>
+    <rdf:_181 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.02.07"/>
+    <rdf:_182 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.02.10"/>
+    <rdf:_183 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.02.11"/>
+    <rdf:_184 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03"/>
+    <rdf:_185 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.01"/>
+    <rdf:_186 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.02"/>
+    <rdf:_187 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.03"/>
+    <rdf:_188 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.04"/>
+    <rdf:_189 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.05"/>
+    <rdf:_18 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.13"/>
+    <rdf:_190 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.06"/>
+    <rdf:_191 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.07"/>
+    <rdf:_192 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.08"/>
+    <rdf:_193 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.03.09"/>
+    <rdf:_194 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.04"/>
+    <rdf:_195 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.04.03"/>
+    <rdf:_196 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.09.04.06"/>
+    <rdf:_197 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.11.02"/>
+    <rdf:_198 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.11.02.19"/>
+    <rdf:_199 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.11.20"/>
+    <rdf:_19 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.14"/>
+    <rdf:_1 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/08.02.03"/>
+    <rdf:_200 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.11.20.02"/>
+    <rdf:_201 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.28.02"/>
+    <rdf:_202 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/26.28.02.02"/>
+    <rdf:_20 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.15"/>
+    <rdf:_21 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.16"/>
+    <rdf:_22 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.17"/>
+    <rdf:_23 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.18"/>
+    <rdf:_24 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.19"/>
+    <rdf:_25 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.20"/>
+    <rdf:_26 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.21"/>
+    <rdf:_27 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.66.22"/>
+    <rdf:_28 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.10"/>
+    <rdf:_29 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.10.01"/>
+    <rdf:_2 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/08.02.03.14"/>
+    <rdf:_30 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.10.02"/>
+    <rdf:_31 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11"/>
+    <rdf:_32 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.01"/>
+    <rdf:_33 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.02"/>
+    <rdf:_34 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.03"/>
+    <rdf:_35 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.04"/>
+    <rdf:_36 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.05"/>
+    <rdf:_37 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.06"/>
+    <rdf:_38 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.07"/>
+    <rdf:_39 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.08"/>
+    <rdf:_3 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/08.02.08"/>
+    <rdf:_40 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.09"/>
+    <rdf:_41 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.10"/>
+    <rdf:_42 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.11"/>
+    <rdf:_43 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.12"/>
+    <rdf:_44 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.13"/>
+    <rdf:_45 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.11.14"/>
+    <rdf:_46 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.12"/>
+    <rdf:_47 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.12.01"/>
+    <rdf:_48 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.12.02"/>
+    <rdf:_49 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.12.03"/>
+    <rdf:_4 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/08.02.08.01"/>
+    <rdf:_50 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.12.04"/>
+    <rdf:_51 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.12.05"/>
+    <rdf:_52 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.12.06"/>
+    <rdf:_53 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13"/>
+    <rdf:_54 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.01"/>
+    <rdf:_55 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.02"/>
+    <rdf:_56 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.03"/>
+    <rdf:_57 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.04"/>
+    <rdf:_58 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.05"/>
+    <rdf:_59 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.06"/>
+    <rdf:_5 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.03.16"/>
+    <rdf:_60 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.07"/>
+    <rdf:_61 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.08"/>
+    <rdf:_62 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.09"/>
+    <rdf:_63 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.10"/>
+    <rdf:_64 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.11"/>
+    <rdf:_65 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.12"/>
+    <rdf:_66 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.13.13"/>
+    <rdf:_67 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.14"/>
+    <rdf:_68 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.14.01"/>
+    <rdf:_69 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.34.14.02"/>
+    <rdf:_6 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.03.16.01"/>
+    <rdf:_70 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.37.03"/>
+    <rdf:_71 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.37.03.01"/>
+    <rdf:_72 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.37.03.02"/>
+    <rdf:_73 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.37.03.05"/>
+    <rdf:_74 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.37.03.08"/>
+    <rdf:_75 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42"/>
+    <rdf:_76 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.01"/>
+    <rdf:_77 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.01.01"/>
+    <rdf:_78 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.01.02"/>
+    <rdf:_79 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.01.03"/>
+    <rdf:_7 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.03.16.02"/>
+    <rdf:_80 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02"/>
+    <rdf:_81 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.01"/>
+    <rdf:_82 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.02"/>
+    <rdf:_83 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.03"/>
+    <rdf:_84 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.04"/>
+    <rdf:_85 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.05"/>
+    <rdf:_86 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.06"/>
+    <rdf:_87 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.07"/>
+    <rdf:_88 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.08"/>
+    <rdf:_89 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.09"/>
+    <rdf:_8 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.56"/>
+    <rdf:_90 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.02.10"/>
+    <rdf:_91 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03"/>
+    <rdf:_92 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.01"/>
+    <rdf:_93 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.02"/>
+    <rdf:_94 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.03"/>
+    <rdf:_95 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.04"/>
+    <rdf:_96 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.05"/>
+    <rdf:_97 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.06"/>
+    <rdf:_98 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.07"/>
+    <rdf:_99 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.42.03.08"/>
+    <rdf:_9 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-03-30/us/md/exec/comar/09.12.56.03"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Bag"/>
+  </rdf:Description>
+</rdf:RDF>
