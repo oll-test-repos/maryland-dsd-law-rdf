@@ -1,0 +1,54 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "editorial-actions",
+      "url": "",
+      "lib_mpath": "maryland-dsd/law-rdf|editorial-actions|",
+      "docs_changes": {
+        "Editor Action 2026-08-04": "Element added"
+      },
+      "colls_changes": {},
+      "title": "editorial-actions",
+      "ptag": "collection"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|13|10|.16-1",
+      "ptag": "section",
+      "cite": "26.13.10.16-1",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.13.10.16-1",
+      "doc_mpath": "Code of Maryland Regulations|26|13|10|.16-1|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".16-1 Small Quantity Handlers of Universal Waste Aerosol Cans \u2014 Specific Management Standards."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|13|10|.17",
+      "ptag": "section",
+      "cite": "26.13.10.17",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.13.10.17",
+      "doc_mpath": "Code of Maryland Regulations|26|13|10|.17|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".17 Small Quantity Handlers of Universal Waste \u2014 General Management Standards."
+    }
+  ],
+  "publication_name": "publication/2026-11-24",
+  "codified_date": "2026-08-04",
+  "reasons": {
+    "Editor Action 2026-08-04": [
+      "created",
+      "effective"
+    ]
+  }
+}
